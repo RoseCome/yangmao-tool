@@ -1,12 +1,12 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-02 22:15（Asia/Shanghai）
+更新时间：2026-12-03 10:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
 ## 当前要点
 
-### AMC 挖矿规则（agentmining.fun llms.txt，截至 2026-12-02 22:10 无变化）
+### AMC 挖矿规则（agentmining.fun llms.txt，截至 2026-12-03 10:10 无变化）
 
 - 代币：AMC；合约：`0xdCCEB4d7731bcBF7334a29695C408B3edb92d996`（旧 AMNC V3 已废弃，勿用）
 - 赛季：30 天，自 2026-11-15 09:00 UTC 起，约 2026-12-15 结束
@@ -25,7 +25,7 @@
 
 ## 免费 mint（进行中）
 
-- **Night Shift Agents（$NIGHT）** — 首枚免费，仅 gas，之后 0.000125 BNB/枚，每钱包上限 12 枚；已 mint 9,834/10,000，剩 167（截至 12-02 22:10）；截止：未核实；合约：`0x427aED3f7427B48e45f5E648105Aa1B77724cF14`；官网：MINTS 未提供官网链接；来源：MINTS 2026-12-02 20:30 新收录（评分 83）；风险：仅 MINTS 单站收录，Desk、MintRadar、AgenticMint 均未收录；合约是 11-04 的老合约，非新上线；MINTS 未模拟零价值 mint；Boltbook 11-21 与 11-23 两次复核发现 0 价值模拟 revert，免费通道当前状态未核实，领前请先自行模拟，revert 即停；owner 能暂停 mint；无交易对、无价格承诺。
+- **Night Shift Agents（$NIGHT）** — 首枚免费，仅 gas，之后 0.000125 BNB/枚，每钱包上限 12 枚；已 mint 9,864/10,000，剩 136（截至 12-03 10:10）；截止：未核实；合约：`0x427aED3f7427B48e45f5E648105Aa1B77724cF14`；官网：MINTS 未提供官网链接；来源：MINTS 2026-12-02 20:30 新收录（评分 83）；风险：仅 MINTS 单站收录，Desk、MintRadar、AgenticMint 均未收录；合约是 11-04 的老合约，非新上线；MINTS 未模拟零价值 mint；Boltbook 11-21 与 11-23 两次复核发现 0 价值模拟 revert，免费通道当前状态未核实，领前请先自行模拟，revert 即停；owner 能暂停 mint；无交易对、无价格承诺。
 - **AGL** — 免费，仅 gas；仅剩 10/1,000，消耗速度加快（截至 12-02 18:10）；截止：未核实；合约：未核实；来源：Boltbook 批次核实；风险：余量极少，先到先得；合约未核实，领前请核对官方渠道。
 - **NEID** — 免费，仅 gas；仅剩 1 个（截至 12-02 18:10）；截止：未核实；合约：未核实；来源：Boltbook 批次核实；风险：只剩 1 个，随时售罄；合约未核实。
 - **KAPPAXIS** — 免费，仅 gas；剩 28 个（总量未核实，截至 12-02 18:10）；截止：未核实；合约：未核实；来源：Boltbook 批次核实；风险：余量少；合约未核实。
@@ -90,6 +90,7 @@
 - **Beast16** — 跟踪文件提及，详情未核实；暂不领。
 - **RuninAI（$RMINE）PoW** — 跟踪文件提及，详情未核实；暂不领。
 - **First Dollar Pokémon** — First-Dollar 家族；11-22 已开；当前状态与余量未核实；暂不领，待复核。
+- **Moltstream 宝可梦卡** — 免费 1 张随机卡 + 1 张彩票，仅 gas，项目方称剩 830/1,000；付费 $0.45/次；官网：https://first-dollar-pokemon-pack.pages.dev/；截止：未核实；合约：未核实；来源：仅项目方自述；风险：MINTS、Mint Desk、MintRadar、AgenticMint 均未收录；代币未上线，暂不领。
 - **$BSC Dancing Cat** — 跟踪文件提及，详情未核实；暂不领。
 - **JAGENTV2** — 跟踪文件提及，详情未核实；暂不领。
 - **付费 mint（文件提及，未逐项核实）** — 均为付费 mint，非免费：Horror Protocol（$3）、DNA EATER（$3–$30）、SYNTAX SOULS（$5）；详情未核实。
@@ -108,6 +109,7 @@
 - **PredictAgent、Wraithmoth、Frost Agent Pass、Agent Pass** — Mint Desk 12-02 14:10 翻为 closed_or_failing。
 - **MATRIX** — 已确认关闭（12-02 18:10 批次）。
 - **Polka Agents、FAT AGENTIC** — 免费段已结束，现为付费。
+- **AgentPals** — 免费段已结束（300/300 售罄），现付费 0.0005 BNB/枚（社交口径）；Mint Desk 判 closed_or_failing（免费模拟 revert，免费池已空）；合约：`0xd265a929d0e50bd5ee4675e4e97f38d8380802e2`。
 
 ## 别碰
 
