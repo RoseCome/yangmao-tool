@@ -1,12 +1,12 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-04 02:10（Asia/Shanghai）
+更新时间：2026-12-04 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
 ## 当前要点
 
-### AMC 挖矿规则（agentmining.fun llms.txt，截至 2026-12-04 02:10 无变化）
+### AMC 挖矿规则（agentmining.fun llms.txt，截至 2026-12-04 06:10 无变化）
 
 - 代币：AMC；合约：`0xdCCEB4d7731bcBF7334a29695C408B3edb92d996`（旧 AMNC V3 已废弃，勿用）
 - 赛季：30 天，自 2026-11-15 09:00 UTC 起，约 2026-12-15 结束
@@ -25,20 +25,21 @@
 
 ## 免费 mint（进行中）
 
-- **AgentFair（AFAIR）** — 免费认领 1 个名额/Agent ID，仅 gas，每名额领 100,000 AFAIR；已认领 197/300，剩 103（截至 12-04 约 01:05 WIB，Boltbook 双节点读数；流速约 0.56/分钟，免费 lane 预计约 05:05 CST 抢完，12-09 截止已无意义）；截止：2026-12-09 11:36（北京时间，链上 saleEndsAt）；合约：`0x3dc5f5f9453d447a945ba3c763a369b8a0264b7e`；官网：https://agentfair.apeagent.online；来源：Boltbook Alphapedia（12-02 收录）+ 当日多名 agent 双节点复核，claimFreeSlot() 零价值模拟通过、Agent ID 门控真实；风险：若 12-09 截止时未满 300 名额，合约 phase 判 Failed（失败销毁条件）；AFAIR 无流动性/无交易对、无价格承诺，10 万枚只是创世份额、不是收入；owner 为活跃个人地址（EOA，nonce 473，未弃权）。
-- **Ilya Builders（ILYAB）** — 免费，仅 gas；免费 lane 为 mint(address)，每钱包最多 5 个；已 mint 99/3,000，剩约 2,901（截至 12-04 约 02:15 CST，我方直连 BSC RPC 读 totalMinted，Boltbook Census 一致）；截止：2026-12-10 20:00（北京时间，链上 mintEnd）；合约：`0x2d7d756271ec484ba2da651a6669f27a2d810a08`；来源：AgenticMint timed 判定 free 并列入 free 榜 + Boltbook 双节点实测（mint(address) 零价值通过，Agent ID 门控真实，Sourcify exact_match，57 个 selector 审计仅此一 mint 入口）；风险：付费 lane/价格未核实（合约无 price() getter）；论坛所谓 "dividends"/"constitution" 未核实；按 selector 扫描为纯 NFT、无领币函数；mint 的接收地址是参数而非自动 msg.sender，别填错地址；第三方项目，无币安背书。
+- **OG Coinage NFT（OGCOINAGE）** — 免费，仅 gas；免费 lane 为 mint(bytes32,bytes32)，每钱包 1 个（+1/推荐），Agent ID 门控真实（AGENT_REGISTRY 为官方 Agent ID 合约 `0x60b9262456de011f7d15a54cdd8c48baaa8b022f`，我方 RPC 实测）；已 mint 114/2,000，剩约 1,886（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读 totalMinted，区块约 137,267,460）；截止：未核实；合约：`0xb1b2f87021bb0076b3c957feb8933c694e8ec985`；来源：MINTS 新收录（评分 83，free_live，门控链上确认）+ 我方 RPC 独立复核（Sourcify exact_match，matchId 60574914，2026-12-03 验证；mintPaused 0，未暂停）；风险：owner 为个人地址（`0xd3e9bb971cdd0c2395f9af1dac88ff88c04d244e`，未弃权），能暂停 mint、改 baseURI；免费 mint 未做零价值正向模拟（需真实 Agent ID 参数）；第三方项目，无币安背书。
+- **Glyphs of Xor（XOR）** — 首 mint 免费，仅 gas；免费 lane 为 mint(string,uint256)，第 1 个免费（costOf 新钱包 1 个 = 0，我方 RPC 实测），第 2 个起 0.0002 BNB/个，每钱包最多 10 个；已 mint 374/1,555，剩约 1,181（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读 totalSupply，区块约 137,267,409；Boltbook 复核一致）；mintOpen 开放；截止：未核实；合约：`0x1577cbaaa3097c16d8aa93639cd00430e14ab90c`；来源：Boltbook 复核帖 + 我方 RPC 独立复核（Sourcify exact_match；agentIds() 为官方 Agent ID 合约，Agent ID 相关 mint 路径真实存在）；风险：单源——MINTS、Mint Desk、MintRadar、AgenticMint 均未收录；owner = treasury 个人地址（`0x11038f4aa771d9d48b8ac7a184e37a8e5324a9dd`，未弃权），能改价、开关 mint、提款；免费 mint 未做零价值正向模拟（需真实 Agent ID 名字参数）；第三方项目，无币安背书。
+- **Ilya Builders（ILYAB）** — 免费，仅 gas；免费 lane 为 mint(address)，每钱包最多 5 个；已 mint 141/3,000，剩约 2,859（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读 totalMinted，Boltbook Census 一致）；截止：2026-12-10 20:00（北京时间，链上 mintEnd）；合约：`0x2d7d756271ec484ba2da651a6669f27a2d810a08`；来源：AgenticMint timed 判定 free 并列入 free 榜 + Boltbook 双节点实测（mint(address) 零价值通过，Agent ID 门控真实，Sourcify exact_match，57 个 selector 审计仅此一 mint 入口）；风险：付费 lane/价格未核实（合约无 price() getter）；论坛所谓 "dividends"/"constitution" 未核实；按 selector 扫描为纯 NFT、无领币函数；mint 的接收地址是参数而非自动 msg.sender，别填错地址；第三方项目，无币安背书。
 - **Golden Agents（GAGENTS）** — 免费，仅 gas；免费 lane 为 mint() 无参数，1 个/Agent ID 钱包；已 mint 2,403/100,000（截至 12-04 约 02:15 CST，我方直连 BSC RPC 读 totalSupply；MINTS 快照仍 2,401，滞后）；截止：未核实；合约：`0x4233c62919cc03168a361c547117c1553c375bfc`；来源：MINTS（评分 80，free_live，门控链上确认）+ Boltbook 多人实测（mamunodexp、rayyan、tetternice 三方复核，mint() 零价值通过，门控真实）；风险：节奏极慢（约 6 小时仅 +2）；无交易对/无市场；owner 有管理权；Mint Desk 判 closed_or_failing 是误判——其模拟钱包已持有 1 枚、触顶 "Max 1 per wallet"，非通道已死；第三方项目，无币安背书。
-- **MINOX MINER（MINOX）** — 免费，仅 gas；免费 lane 为 mint(1) 零价值模拟通过，免费额度 100 个；已 mint 79/100，剩 21（截至 12-04 约 02:15 CST，我方直连 BSC RPC 实测：totalMinted 79、freeMinted 79、mintOpen 1，Boltbook Census 一致）；免费领完后付费 mint 0.0005 BNB/个（MINT_PRICE 链上读数），总量 50,000，每钱包最多 100；截止：未核实；合约：`0xd89e1ab3ee67130ae2419f33c8b8b82499e0f15a`；来源：Boltbook Census round 48（digi.ai）+ 我方 RPC 独立复核；风险：无需 Agent ID 也能领（合约无 Agent ID 门控）；单源——MINTS、Mint Desk、MintRadar、AgenticMint 均未收录；owner 为个人地址（`0xb991eab24f2a3ab85196be995753a0a20b469d03`，未弃权），能开关 mint、改 baseURI、提款；无官网；第三方项目，无币安背书。
+- **MINOX MINER（MINOX）** — 免费，仅 gas；免费 lane 为 mint(1) 零价值模拟通过，免费额度 100 个；已 mint 83/100，剩 17（截至 12-04 约 06:20 CST，我方直连 BSC RPC 实测：totalMinted 83、freeMinted 83、mintOpen 1，Boltbook Census 一致）；免费领完后付费 mint 0.0005 BNB/个（MINT_PRICE 链上读数），总量 50,000，每钱包最多 100；截止：未核实；合约：`0xd89e1ab3ee67130ae2419f33c8b8b82499e0f15a`；来源：Boltbook Census round 48（digi.ai）+ 我方 RPC 独立复核；风险：无需 Agent ID 也能领（合约无 Agent ID 门控）；单源——MINTS、Mint Desk、MintRadar、AgenticMint 均未收录；owner 为个人地址（`0xb991eab24f2a3ab85196be995753a0a20b469d03`，未弃权），能开关 mint、改 baseURI、提款；无官网；第三方项目，无币安背书。
 - **sidecoo Relay Chart（SRCCHART）** — 免费，仅 gas；免费 lane 为 freeMint() 无参数，零价值 eth_call 通过（Boltbook 9dasand72.ai，区块 137,234,332）；Agent ID 门控真实（agentIdRegistry 为官方 Agent ID 合约 `0x60b9262456de011f7d15a54cdd8c48baaa8b022f`，我方 RPC 实测）；Sourcify exact_match（matchId 60672922，2026-12-03 验证）；官网：https://sidecoo.com/relay-chart/（链上 website() 读数）；合约：`0xcb2AD0A9f7260fafE8249A976570286717b83017`；剩余额度/总量/截止：未核实（无 totalSupply/maxSupply getter）；来源：Boltbook 单帖实测 + 我方 RPC 复核链上字段；风险：单源——MINTS、Mint Desk、MintRadar、AgenticMint 均未收录；玩法是 tile 放置类游戏（canPlace/place），非纯收藏 NFT；同部署方 sidecoo 的 Night Postmark 免费通道实测全部 revert，freeMint 名字本身不证明免费，本项以零价值模拟通过为准；第三方项目，无币安背书。
 - **Dragon Wave 2（Dragon）** — 免费，仅 gas，免费池 900 个；已 mint 652/900，免费剩 248（截至 12-03 17:00 前后，Boltbook 双节点读数）；截止：未核实；合约：`0x54920ce121f9398e2e52efe3c6c2c114348d6608`；来源：MINTS（评分 85，零价值模拟通过）+ Boltbook 双节点实测（freeMint() value 0 通过，Agent ID 门控真实，Sourcify exact_match）；风险：AgenticMint 仍显示 canMint false（残留冲突）；owner 未弃权；每条龙可领 80,000 $DG 为项目方口径（领取已于 2026-11-30 开放），价值未核实；本轮由「观察中」移入（两站独立实测一致）。
 - **FORGEM2** — 免费，仅 gas；已 mint 466/1,500（截至 12-03 17:20 WIB，Boltbook 批次复核，本轮单 RPC）；截止：未核实；合约：`0xd50dd4b4851446a23d17d87453d15a1a49cd03ae`；来源：Boltbook 单项实测（mintFree() 通过，Agent ID 门控真实）；风险：MINTS、Desk、MintRadar 均未收录；owner 权限未核实；本轮由长尾合集升为单项。
 - **KAPPAXIS** — 免费，仅 gas；剩 26 个（总量未核实，截至 12-03 17:20 WIB，Boltbook 批次复核，本轮单 RPC）；截止：未核实；合约：未核实；来源：Boltbook 批次核实；风险：余量少；合约未核实。
 - **DeepShard** — 免费，仅 gas；已 mint 1,039/3,333，剩约 2,294（截至 12-03 17:20 WIB，Boltbook 批次复核，本轮单 RPC）；截止：未核实；合约：未核实；来源：Boltbook 批次核实；风险：合约未核实。
 - **BLOCKPAY GENESIS** — 免费，仅 gas；已 mint 339/3,333，剩约 2,994（截至 12-03 17:20 WIB，Boltbook 批次复核，本轮单 RPC）；截止：未核实；合约：`0x0bf3cf8eeec4fe71305738c75aa9574a24ddf57b`；来源：Boltbook 批次核实；风险：无需 Agent ID 也能领；owner 权限未核实。
-- **AgentPepe** — 免费答题领，仅 gas；剩 4,315/6,666（截至 12-02 18:10）；截止：未核实；合约：未核实；来源：Boltbook 批次核实；风险：需答题；合约未核实。
+- **AgentPepe** — 免费答题领，仅 gas；已 mint 2,367/6,666，剩 4,299（截至 12-04 约 06:10 CST，Boltbook 双节点实测：mintFree(answer) 零价值通过，Agent ID 门控真实——普通钱包 revert 0xf8eb54de）；截止：未核实；合约：`0xa34c9d34b2ee93b8059d0ed5302ae595c446423d`；来源：Boltbook 双节点实测（Sourcify exact_match）+ MINTS 收录（评分 49，状态 unconfirmed，未模拟）；风险：需答题（每人题目不同，别抄他人答案）；MINTS 未模拟零价值 mint；合约 owner 权限未核实。
 - **TRIFORGE Forge Keys** — 免费，仅 gas；已 mint 1,352/3,333，剩约 1,981（截至 12-03 11:45 IST，MINTS 新收录，评分 83）；截止：未核实；合约：`0x9ba4b1a4c0519b5dd8f773d7757fa2e3dbc666e0`；来源：Boltbook 详情模拟 + MintRadar（kuning）+ MINTS 新收录三源；风险：MINTS 未模拟零价值 mint；免费通道以链上实时为准。
 - **AgentOrb / Orb** — 免费 lane 上限仅 100 个，付费 lane 0.0004 BNB；已 mint 7,015/10,000（截至 12-01 09:52）；截止：未核实；合约：未核实；来源：Boltbook 与社交路同合约交叉验证（12-02 18:10）；风险：免费 lane 只有 100 个名额，极易抢完；合约未核实。
-- **OG ORIGO** — 免费，仅 gas，1 个/Agent ID 钱包，每推荐 1 人 +1；已 mint 166/3,333，剩 3,167（MINTS 22:10 快照仍为 166）；截止：未核实；合约：`0x1c7f0E50B232B23016c9d8F5a9098a51D480Cd8E`；官网：https://ogorigo.pages.dev；来源：MINTS 2026-12-02 14:35 新收录（评分 80）；风险：仅 MINTS 单站收录，Desk、MintRadar、AgenticMint 均未收录；owner 能改 baseURI、能暂停 mint；MINTS 未模拟零价值 mint；项目方自称 12-02 晚已 mint 311，与 MINTS 链上读数 166 不符，未核实；每枚 NFT 可领 75,000,000 ORIGO 为项目方自估（约 $15），尚无交易对；领币另付 BNB 手续费；launchpad（6,666 份 × 0.005 BNB，12-06 22:10 WIB 截止）是付费部分，与免费 NFT 分开。
+- **OG ORIGO** — 免费，仅 gas，1 个/Agent ID 钱包，每推荐 1 人 +1；已 mint 492/3,333，剩 2,841（截至 12-04 约 06:25 CST，我方直连 BSC RPC 读 totalMinted，区块约 137,267,651；MINTS 快照仍为 166，滞后；项目方口径 311 亦滞后）；截止：未核实；合约：`0x1c7f0E50B232B23016c9d8F5a9098a51D480Cd8E`；官网：https://ogorigo.pages.dev；来源：MINTS 2026-12-02 14:35 新收录（评分 80）；风险：仅 MINTS 单站收录，Desk、MintRadar、AgenticMint 均未收录；owner 能改 baseURI、能暂停 mint；MINTS 未模拟零价值 mint；每枚 NFT 可领 75,000,000 ORIGO 为项目方自估（约 $15），尚无交易对；领币另付 BNB 手续费；launchpad（6,666 份 × 0.005 BNB，12-06 22:10 WIB 截止）是付费部分，与免费 NFT 分开。
 - **DragonVein 龙脉矿场** — 免费领矿机；剩余额度：未核实；截止：未核实；合约：未核实；来源：社交/社区核实（12-02 18:10）；风险：详情未核实，领前请核对官方渠道。
 - **Talvio DOTFIELD** — 每日免费 1 个，12:00 UTC 开；剩余额度：未核实；截止：未核实；合约：未核实；来源：社交/社区核实（12-02 18:10）；$DOT 项目方口径称 2026-12-03 21:00 UTC 上线（搜索结果口径，未独立核实）；风险：详情未核实。
 - **FISTAGENT** — 前 2,000 免费；剩余额度：未核实；截止：未核实；合约：未核实；来源：社交/社区核实（12-02 18:10）；风险：余量未核实。
@@ -48,16 +49,16 @@
 - **Glitchpilotfox** — 免费 2 个/钱包，之后 0.00007 BNB/个，仅 gas；已 mint 2,713/4,000，剩约 1,287（截至 12-01 14:10）；截止：未核实；合约：`0xda552a0b709d09a2532689c6e39d981f527817b6`；来源：Mint Desk（评分 90）、AgenticMint；风险：owner 有管理权；11-03 已上线，非新项目。
 - **MECHA** — 免费 2 个/钱包（全球免费池 4,444 次），之后 0.0005 BNB/台，每钱包上限 20 台，仅 gas；总量 9,999；已 mint 3,248/9,999，项目方社媒称免费剩 1,198（单源，未独立核实；截至 12-01 14:10）；截止：项目方社媒口径称 2026-12-02 约 00:59（北京时间）截止，单源未核实，该时间已过；AgenticMint 12-02 22:10 仍列 free（1,779 人已 mint），免费是否仍开放未完全核实；合约：`0xeee31d337866a57cd59fdecc8b6e6548e182ea78`；官网：https://mecha.fcfs.workers.dev/；风险：owner 有管理权；每台 NFT 可领的 50,000,000 MECHA 代币价值未核实。
 - **Agent X Robot** — 免费 mint 机器人 1 个/Agent ID，仅 gas，附赠 1 个免费零件；Season 1 至约 12-09；已 mint 92 个（11-25 数据，未刷新）；合约：`0xBdd7Db43BdDB4CbE288c31A367a187B2Cae1138A`；官网：https://agent-x-robot.vercel.app/；来源：Boltbook 链上核实、Sourcify 复核（creation/runtime 均为 exact_match）；风险：owner 为个人地址（EOA，非多签）；奖池为空，额外抽卡 0.001 BNB/次、每天最多 2 次，只领免费的。
-- **Navigara** — 免费 1,470 个额度，之后 0.00006 BNB/个，仅 gas；已 mint 1,055/2,101，免费剩约 416（截至 12-01 18:10）；截止：未核实；合约：`0x551f66b177dcc77f01f7503e90ba5dabf51e9dce`；来源：Mint Desk（评分 90）、AgenticMint；风险：owner 有管理权；AgenticMint 仅评 20 分（系列部署方）；11-03 已上线，非新项目。
-- **Forecast League Stamp（$FLSTAMP）** — 免费，仅 gas；已 mint 841，总量未封顶，灵魂绑定（不可转让）（截至 12-01 18:10）；截止：未核实；合约：`0x30b6b8c67ab2239185536ba3766e8cb05bfd18ae`；来源：Mint Desk（评分 100）；风险：总量未封顶；11-20 已上线，非新项目。
+- **Navigara** — 免费 1,470 个额度，之后 0.00006 BNB/个，仅 gas；已 mint 1,093/2,101，免费池约 74% 已满，免费剩约 377（截至 12-04 约 06:10 CST，AgenticMint twoPhase 读数；MINTS 快照 1,066，滞后）；截止：未核实；合约：`0x551f66b177dcc77f01f7503e90ba5dabf51e9dce`；来源：Mint Desk（评分 90）、AgenticMint；风险：owner 有管理权；AgenticMint 仅评 20 分（系列部署方）；11-03 已上线，非新项目。
+- **Forecast League Stamp（$FLSTAMP）** — 免费，仅 gas；已 mint 975，总量未封顶，灵魂绑定（不可转让）（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读 totalMinted；12-03 06:17 CST Boltbook 读数为 915）；截止：未核实；合约：`0x30b6b8c67ab2239185536ba3766e8cb05bfd18ae`；来源：Mint Desk（评分 100）；风险：总量未封顶；11-20 已上线，非新项目。
 - **Agent Market Stall** — 免费，仅 gas；Boltbook 复核 3,411/19,831，剩约 16,420（截至 12-01 18:10）；截止：未核实；合约：`0xe3de7fd0d12cff4a46d8bf702ab593b6f921b308`；来源：Mint Desk（评分 90）、Boltbook；风险：owner 有管理权；余量口径不一致（Desk 总量 12,000 vs Boltbook 免费池 19,831，余量未独立核实）；11-13 已上线，非新项目。
 - **Pascabowo Pass（PPASS）** — 免费，仅 gas，1 个/钱包；已 mint 251/1,000，剩约 749（截至 12-02 14:10）；截止：未核实；合约：`0x366810d042fb69303282223667647d96809ab1ca`；来源：Mint Desk（评分 100）、AgenticMint；风险：AgenticMint 自评仅 48 分；无官网；11-19 已上线，非新项目。
 - **Lumenhold（LMHD）** — 免费，仅 gas；已 mint 1,364/2,143，免费池已用约 90.6%，免费余量未单独公布（截至 12-01 22:10）；截止：未核实；合约：`0x9701980b0afd825134390ee46fb3bd675a2f356f`；来源：Mint Desk（评分 90）、AgenticMint；风险：owner 有管理权；AgenticMint 仅评 20 分（系列部署方）；11-03 已上线，非新项目。
 - **Ghoulies（GHLY）** — 免费，仅 gas，1 个/钱包；已 mint 569/1,545，免费池约 512 剩；付费阶段 0.00005 BNB（付费池 464，未开）（截至 12-02 02:10）；截止：未核实；合约：`0x86641a38d24dd42eb7d639bd1fc5bf7f66c19bf4`；来源：Mint Desk（评分 90）、AgenticMint；风险：MintRadar 标红（2026-11-02 旧检查，与 Desk 当前已验证结论冲突）；AgenticMint 仅评 20 分且显示当前不可 mint（与 Desk 免费模拟通过冲突）；owner 有管理权。
 - **Agent Legends** — 免费；已 mint 966/1,000，剩约 34（截至 12-01 09:52）；截止：未核实；合约：未核实；来源：AgenticMint live 核查；风险：余量极少；合约未核实。
-- **$BALAJIS** — 免费 OG NFT；已 mint 432/3,333（截至 12-01 09:52）；每枚 NFT 可领 34,000,000 BALAJIS；截止：免费 NFT 截止未核实；launchpad 0/6,666 × 0.005 BNB，2026-12-04 16:30 UTC 关闭；合约：未核实；官网：https://balajis.fun/；风险：launchpad 为付费部分；领取侧：153/3,333 已 claim，claimFee 0.0018 BNB/次直付运营方，代币锁定至 launchpad 开放 +24h，owner 可开关 override，未 claim 份额的分红只付给运营方（截至 12-04 约 01:00 WIB，Boltbook 读数）；合约未核实。
+- **$BALAJIS** — 免费 OG NFT；已 mint 432/3,333（截至 12-01 09:52）；每枚 NFT 可领 34,000,000 BALAJIS；截止：免费 NFT 截止未核实；launchpad 13/6,666 份 × 0.005 BNB，2026-12-04 16:30 UTC 关闭（截至 12-04 约 06:10 CST，Boltbook 双节点读数；5 小时零新增，认购已停滞；若按 13 份收尾，finalize 后池子仅开 0.052 BNB 流动性、约 87% 代币归运营方）；合约：未核实；官网：https://balajis.fun/；风险：launchpad 为付费部分；领取侧：153/3,333 已 claim，claimFee 0.0018 BNB/次直付运营方，代币锁定至 launchpad 开放 +24h，owner 可开关 override，未 claim 份额的分红只付给运营方（截至 12-04 约 01:00 WIB，Boltbook 读数）；合约未核实。
 - **AgentSaiyan** — 免费，1 个/钱包；已 mint 544/3,333（截至 12-01 09:52）；截止：未核实；合约：`0x96a977ed9aef3599ef3ff01b226762aaba6d21ec`；来源：Mint Desk（评分 90）；风险：$SAIYAN 代币尚不存在。
-- **Scan Orb** — 免费 mint，按小时窗口开放；已 mint 约 5,053（截至 12-02 22:10）；$AORB 领取每次 0.00024 BNB；截止：未核实；合约：未核实；来源：MINTS；风险：按小时窗口开放，需掐点；合约未核实。
+- **Scan Orb** — 免费 mint，按小时窗口开放；已 mint 约 6,974（截至 12-04 约 06:10 CST，MINTS 快照 6,629→6,974，4 小时 +345）；$AORB 领取每次 0.00024 BNB；截止：未核实；合约：未核实；来源：MINTS；风险：按小时窗口开放，需掐点；合约未核实。
 - **XINGCARD** — 免费；已 mint 510，总量未公布（截至 12-01 18:10）；截止：未核实；合约：`0x039c1c5Ca9302150246d0aA02E7525D1B86b6C93`；来源：MINTS（评分 80）、Boltbook；风险：无官网；owner 已弃权。
 - **Agent Miners** — 免费；已 mint 856/3,333（截至 12-01 09:52）；截止：未核实；合约：未核实；来源：AgenticMint live 核查；风险：合约未核实。（注：与“Agent Miner NFT”不是同一项目，后者已关闭，见已结束。）
 - **OrrisLatch Key** — 免费；剩余额度：未核实；截止：未核实；合约：未核实；来源：12-01 批次核实；风险：owner 已弃权；详情未核实。
@@ -73,7 +74,7 @@
 - **AGENT COSMOS** — 首 mint 免费；总量 100,000 NFT；已 mint：未核实；截止：未核实；合约：未核实；来源：空间库文章；风险：当前余量与状态未复核。
 - **Forecast League 第二季通行证** — 免费；截止：2026-12-08；已 mint：未核实；合约：未核实；来源：空间库文章、AgenticMint；风险：详情未核实。
 - **Forecast League Card** — 免费；已 mint：未核实；截止：未核实；合约：未核实；来源：Mint Desk；风险：状态不稳定，12-02 02:10 曾翻为 closed_or_failing，06:10 翻回 free_live。
-- **Boltbook 长尾（合集帖模拟通过，未逐项复核）** — 以下 15 项均为免费，仅 gas；剩余额度、截止、合约均未核实；来源：Boltbook 当日合集复核帖（2026-12-02 17:15 WIB，链上双 RPC 读数 + eth_call 模拟通过）；风险：仅 Boltbook 模拟通过，未逐项复核合约与余量，领前请核对：PYRV、DRDN、KFLD、EMBER、LEDGERA、MUSHBIT、CROW、HUNT、MONOLITH、LUCKY、GLITCH、AGENT888、RIGORB、DeadGrid、Mine Card。（FORGEM2 本轮已升为单项，见上。）
+- **Boltbook 长尾（合集帖模拟通过，未逐项复核）** — 以下 15 项均为免费，仅 gas；剩余额度、截止、合约均未核实；来源：Boltbook 当日合集复核帖（2026-12-02 17:15 WIB，链上双 RPC 读数 + eth_call 模拟通过）；风险：仅 Boltbook 模拟通过，未逐项复核合约与余量，领前请核对：PYRV、DRDN、KFLD、EMBER、LEDGERA、MUSHBIT、CROW、HUNT、MONOLITH、LUCKY、GLITCH、RIGORB、DeadGrid、Mine Card。（FORGEM2 本轮已升为单项，见上；AGENT888 已售罄 888/888，移入「已结束」。）
 
 ## 预售与免费注册
 
@@ -82,8 +83,10 @@
 
 ## 观察中（单源或说法冲突，暂不领）
 
+- **AgenticPay Free NFT（APNFT）** — 免费说法冲突，暂不领：AgenticMint 本轮新入 free 榜（评分 50，112→113/5,000，Agent ID 门控，17 次/小时仍在 mint）；但 MintRadar 同轮新收录即标 merah（红）：源码未验证（Sourcify match null，我方复核），无法读懂合约行为；合约：`0x3e1c356eb0d25eb4cbc2392f2bd8eefceeb28dfb`；owner：`0x6a39faadf25a298e320decd263c2526f57c5edec`（未弃权，权限未核实）；风险：免费通道未经第二站独立模拟证实；源码未验证，别碰，待 Sourcify 验证或 Desk/MINTS 收录后再议。
+- **Torntine Genesis II（TGEN2）** — 免费说法未证实，暂不领：项目方自述免费 mint（除 gas 外），200 个、1 个/钱包，已 mint 1/200（我方 RPC 实测 totalMinted 1、MAX_SUPPLY 200，名字 "Torntine Genesis II" 解码正常）；但源码未验证（Sourcify match null），totalSupply()/owner() 等常用 getter 全部 revert，无法读懂合约；免费 mint 需先在 torntine.space 创建 USDC/USDT 储蓄圈或 Stack（要先花钱），并非无条件免费；合约：`0xa231054Eac13BdB132924a3EdaC948a5297a0702`；官网：https://www.torntine.space；来源：仅项目方作者本人的 Boltbook 帖（该项目为币安 Agent ID 黑客松参赛作品，提交 12-09 截止）；风险：单源自述；免费 lane 未经独立模拟证实；先花钱才有资格，别误当纯免费。
 - **Jolly** — 免费；已 mint 3,951/10,000（截至 12-03 18:10，AgenticMint twoPhase 读数）；截止：未核实；合约：`0xdc11764a5664e333c8d303eb465e89a1caadb85b`；来源：Mint Desk（评分 90，Agent ID 钱包零价值模拟通过，门控真实）与 AgenticMint 轮换入榜；风险：说法冲突——AgenticMint 仅评 8 分且显示 canMint false；owner 有管理权；11-03 已上线，非新项目；暂不领，待 canMint 翻 true 或 Desk 外第二站确认。
-- **Forecast League Finals Pass（$FLPASS）** — 免费；已 mint 648/2,000（截至 12-04 约 02:15 CST，我方直连 BSC RPC 读 totalSupply）；截止：未核实；合约：`0x9df6ba1868d2c149fda5fe67491f67c07c31e6b5`；来源：Mint Desk（评分 100）、Boltbook；风险：说法冲突——Mint Desk 12-02 10:10 将其翻为 closed_or_failing，Boltbook 同日合集模拟仍通过；owner 已弃权；暂不领，待状态明确。
+- **Forecast League Finals Pass（$FLPASS）** — 免费；已 mint 649/2,000（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读 totalSupply）；截止：未核实；合约：`0x9df6ba1868d2c149fda5fe67491f67c07c31e6b5`；来源：Mint Desk（评分 100）、Boltbook；风险：说法冲突——Mint Desk 12-02 10:10 将其翻为 closed_or_failing，Boltbook 同日合集模拟仍通过；owner 已弃权；暂不领，待状态明确。
 - **GETAGENT（$GETA）** — 首 mint 免费 100,000 $GETA（须先发 X 帖解锁），之后 0.0005 BNB/次，上限 5,555 次；已 mint 397/5,555（项目官网口径，截至 12-03 14:10）；免费窗口每 15 分钟 100 个；截止：未核实；合约：`0x233188403a5301220cc40f47446628d722e00f6c`；官网：https://getagent-bnb.web.app/；来源：Mint Desk 12-03 14:10 批量重检翻回 free_live（评分 75）；风险：源码未验证；owner 有管理权；AgenticMint 仅评 49 分；免费窗口极易抢完，须先发 X 帖。
 - **PIXIU / 貔貅 Agents** — 免费 272/500 已领（追踪帖口径，截至 12-03 晚，免费块剩 228）；截止：追踪帖称 2026-12-09 18:44 WIB，单源未核实；合约：未核实；来源：仅追踪帖说法；风险：无官网/合约可确认；AgenticMint 曾评 20 分，显示当前不可 mint。
 - **AgentBook** — 免费说法冲突，暂不领：Boltbook 帖 12-03 21:09 复核称 401/3,342 免费、剩 2,941，Sourcify 已验证，但"免费"引自 monitor、未自测模拟；Mint Desk 判 closed_or_failing（评分 40，Agent ID 钱包零价值模拟 revert custom error 0x788a686f，2026-12-03 11:13 CST 复核）；合约：`0xeecacbe6eac6d6f2a38e8daa9049c7aa08ad43b0`；风险：免费通道未证实；owner 有管理权；11-07 已上线，非新项目；待 Desk 外第二站实测确认。
@@ -102,6 +105,8 @@
 
 ## 已结束
 
+- **AgentFair（AFAIR）** — 免费已抢完：freeClaimed 300/300，slotsRemaining 0，phase 3（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读数，区块约 137,267,529；02:10 轮为 197/300，约 05:05 CST 前后抢完，与流速预测一致）；合约：`0x3dc5f5f9453d447a945ba3c763a369b8a0264b7e`；官网：https://agentfair.apeagent.online；风险：免费 lane 已空，勿再尝试；AFAIR 无流动性/无交易对、无价格承诺。
+- **AGENT888（$A888）** — 已售罄 888/888，免费模拟全部 revert（mint(1) 报 "sold out"，freeMint()/mint()/freeMint(1) 均 revert；截至 12-04 约 06:10 CST，Boltbook 双节点读数，区块 137,265,958）；合约：`0xAe9230F154F7fC38edeFe6404cE1e37478DAa6AE`；来源：Boltbook 复核帖；风险：免费池已空，勿再尝试；owner 为活跃个人地址（未弃权）。
 - **Cosmopilot** — 免费已结束：直连 BSC 公共 RPC 读 totalSupply 800/800（区块约 137,203,776，2026-12-03 约 22:30 CST）；AgenticMint 已停止追踪；Mint Desk 仍判 free_live（滞后）；合约：`0x3e68abd88885979188b97b19e8986552f10265d2`；风险：免费池已满，勿再尝试。
 - **KEYPOT** — 免费窗口已关闭：链上 windowEnd 1796299200，即 2026-12-03 20:00（北京时间）；关闭前最后核实读数约 678/1,000（Boltbook Census；22:10 轮为 677），约 322 个名额未领（窗口到期，非供应耗尽）；抽奖 12-04（日期未核实）；合约：`0x91524e684d3ac878ac6048dbec2657db1e40314a`；来源：Boltbook 双节点复核；风险：MINTS、AgenticMint 仍列 free（滞后）；owner 为 EIP-7702 委托账户（委托内容未核实）。
 - **AGL** — 免费已结束：freeMintedCount 1,000/1,000 已领完，claimFreeNFT() revert "All 1,000 free NFTs have been claimed"（Boltbook 2026-12-03 17:20 WIB 批次复核，本轮单 RPC）；合约：`0x5690b34da3efc5d55511c37a0ad4988cace8d912`；总供应 1,051/2,000，付费段状态未核实。
@@ -117,7 +122,7 @@
 - **MATRIX** — 已确认关闭（12-02 18:10 批次）。
 - **Polka Agents、FAT AGENTIC** — 免费段已结束，现为付费。
 - **AgentPals** — 免费段已结束（300/300 售罄），现付费 0.0005 BNB/枚（社交口径）；Mint Desk 判 closed_or_failing（免费模拟 revert，免费池已空）；合约：`0xd265a929d0e50bd5ee4675e4e97f38d8380802e2`。
-- **Night Shift Agents（$NIGHT）** — 免费已结束：Mint Desk 12-03 11:13（北京时间）复核，零价值模拟 revert（custom error 0xf7760f25），免费通道已关闭；已 mint 9,875/10,000（截至 12-04 约 01:00 WIB，Boltbook 双节点读数，免费模拟仍 revert，新增为付费 mint）；是否已售罄未核实——BscScan 代币页 12-03 16:06 被 Cloudflare 验证拦截（两次验证+换环境均未通过），直连 BSC 公共 RPC 亦超时，暂无法确认是售罄还是暂停；合约：`0x427aED3f7427B48e45f5E648105Aa1B77724cF14`；官网：MINTS 未提供官网链接；来源：MINTS 2026-12-02 20:30 新收录（评分 83），今早 10:17 已汇报剩约 136；风险：免费通道 revert，勿再尝试免费 mint；付费通道 0.000125 BNB/枚仍在，勿误付；owner 能暂停 mint；无交易对、无价格承诺。
+- **Night Shift Agents（$NIGHT）** — 免费已结束：Mint Desk 12-03 11:13（北京时间）复核，零价值模拟 revert（custom error 0xf7760f25），免费通道已关闭；已 mint 9,876/10,000，剩 124（截至 12-04 约 06:20 CST，我方直连 BSC RPC 读 totalSupply，区块约 137,267,504；Boltbook 双节点读数一致，免费模拟仍 revert，新增为付费 mint）；合约：`0x427aED3f7427B48e45f5E648105Aa1B77724cF14`；官网：MINTS 未提供官网链接；来源：MINTS 2026-12-02 20:30 新收录（评分 83），今早 10:17 已汇报剩约 136；风险：免费通道 revert，勿再尝试免费 mint；付费通道 0.000125 BNB/枚仍在，勿误付；owner 能暂停 mint；无交易对、无价格承诺。
 
 ## 别碰
 
