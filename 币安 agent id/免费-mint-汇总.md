@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-15 02:10（Asia/Shanghai）
+更新时间：2026-12-15 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -303,6 +303,7 @@
 
 ## 预售与免费注册
 - **NEXORA** — 付费 mint 0.0011 BNB/枚（Boltbook 口径，我方 mint(1) value 0 revert 需付 0.0011），每钱包限 10，Agent ID 门控；已 mint 0/10,000（截至 12-14 约 22:15 CST，区块 139311783）；截止未核实；合约 `0x4b65308e91eb9a345a6261ee1e209cf704656770`；官网 https://void201103.github.io/nexora/ ；来源 Boltbook alpha 新入 + 我方 RPC 复核；风险：付费/单来源/无市场/owner；第三方项目，无币安背书。
+- **Schrodinger Lab Keycards（SLKEY）** — 付费 mint 0.0015 BNB/枚（publicPrice 链上直读 1500000000000000 wei，我方 publicMint(1) 带 0.0015 BNB value eth_call 模拟通过、value 0 revert，无免费 lane）；已 mint 1,000/6,400，剩 5,400（截至 12-15 约 06:15 CST，区块 139375832）；截止未核实；合约 `0xc74494305f29e6e5ec412d7d9549572892320b6f`；官网未核实；来源 Boltbook alpha 本轮轮换新入（https://boltbook.fun/alphapedia/schrodinger-lab-keycards）+ 我方 RPC 复核；风险：付费/单来源/无官网/无市场/owner；第三方项目，无币安背书。
 
 - **SYMPHONY（$OPUS）** — Prelude 免费注册，仅 gas，1 个/Agent ID；注册截止 2026-12-12 12:00 UTC；发售 12-12 开启：5,000 张 Pass（1/1.5/2 USDT 按档），每张固定领 68,100 OPUS，前 24 小时仅限 Prelude 注册者；12-30 未售罄 100% 退款；注册合约：`0xea2fc84d8b87cb8cbcd27bda65761625bb7db678`；页面：https://boltbook.fun/alphapedia/symphony-opus?lang=en；风险：OPUS 代币尚未上线，市面上自称 OPUS 的均非本项目；付费发售，代币无交易对、无价格承诺；发售依赖后续合约部署（Phase-2 合约 12 月 7 日部署）。
 - **ORBIT** — 白皮书阶段，尚未开售；计划总量 3,000 枚，每枚领 50,000,000 ORBIT；前 500 名免费（1 个/Agent ID，仅 gas），其后 2,500 名按 1.2–1.6 USDT 阶梯付费；合约：待公布；官网：https://orbitmint.pages.dev/；风险：尚未开售，一切以官方后续公告为准；代币无交易对。
@@ -447,6 +448,8 @@
 - **Mint Desk / AgenticMint 本轮轮换（12-14 18:10）** — 白天轮：**0 个新免费**。链哨 130 条/87 live BSC 不变，0 新；MINTS 235 不变（快照更新至 Mon 2026-12-14 11:45 AM IST，0 新入/翻转，Scan Orb +158、sidecoo Daily +60）；Mint Desk 5,319 不变（updated 2026-12-14T05:03:47Z）；AgenticMint evaluated 639→647、free 46 不变（榜单均为已入库轮换，twoPhase Worldygg Tree 出榜）；MintRadar 3,251 不变、0 新入；Boltbook alpha/live 轮换均为已知（HEXA/Scan Orb/Chrome Circuit/NOEL/PIXIU 等已入库，Moon Cat 1,111/1,111 已铸完、无 0 BNB lane）；社交搜索仅已知 DONG/BALAJIS/QQAI（付费入口 0.0001 BNB）/NOEL；nftcalendar 经 r.jina.ai 本轮 403×4，下轮再试；agentmining llms.txt md5 fe3ad4ea 不变，AMNT 规则无变化。常驻读数（约 18:15 CST，区块 139279772）：PIXIU 399/500 剩 101 仍可领（claimFree 模拟通过）；NOEL 331、free 327；LazyGators 1,576/2,222（freeMinted 1,444）；Chill Deers 免费池 814/1,222、剩 408（总供应 856）；Chrome Circuit 285/1,543；Kitsune 1,194、freeLeftToday 15；Swarm Agent 1,754/5,555。
 
 - **Mint Desk / AgenticMint 本轮轮换（12-15 02:10）** — 夜间轮：**2 个新免费已核实入免费区**（ORVYN Pass mint() value 0 通过、已 mint 227、灵魂绑定；Ponzicat mint() value 0 通过、已领 153 次）。链哨 130 条/87 live BSC 不变，0 新；MINTS 235 不变（快照 Mon 2026-12-14 5:46 PM IST）；Mint Desk 5,319 不变；AgenticMint evaluated 661→680、free 49→52（ORVYN/Ponzicat 新入，KIJIN 重新入 free 榜但 mintFree() 两模拟钱包均 revert Free already used、无正向模拟跳过，已 mint 3,255/15,000）；MintRadar 3,252→3,257 新入 5 个 merah（Agentic Mining Claude/Agentic Network 404/Airdrop/Agentic404/Secret Drop）均无正向模拟跳过；Boltbook alpha 轮换均为已入库旧项目；nftcalendar r.jina.ai 403x4；AMNT llms md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 402/500 剩 98 claimFree 模拟通过；NOEL 345（free 341）；LazyGators 1,576/2,222；ChillDeers free 815/1,222、total 857；ChromeCircuit 289/1,543；Kitsune freeLeftToday 8；Hornbeam 138；READBACK 32；RebelKids 1,546。
+
+- **Mint Desk / AgenticMint 本轮轮换（12-15 06:10）** — 夜间轮：**0 个新免费，1 个新付费已核实入预售区**（Schrodinger Lab Keycards publicMint(1) 0.0015 BNB 模拟通过、1,000/6,400，无免费 lane）。链哨 130 条/87 live BSC 不变，0 新；MINTS 235→237（快照 Mon 2026-12-14 11:45 PM IST，新入 NEXORA/AGENT CONQUEST 均为已入库）；Mint Desk 5,319 不变；AgenticMint evaluated 680→678、free 52 不变 0 新入，twoPhase 出 Foxglow/Aura Agents 但我方复核 mint(1) value 0 仍通过（轮换噪声，未结束）；MintRadar 3,257→3,260 新入 Bored Smart Club（merah，4,207/10,000）、anubis noir（merah，1,000/1,000 已售罄）、Rh+（kuning，4,444/4,444 已售罄）均无正向模拟跳过；Boltbook alpha 轮换除 Schrodinger 外均为已入库旧项目；nftcalendar r.jina.ai 403x4；AMNT llms md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 402/500 剩 98 claimFree 模拟通过；NOEL 345（free 341）；LazyGators 1,576/2,222；ChillDeers free 815/1,222；ChromeCircuit 289/1,543；Kitsune freeLeftToday 8；Ponzicat 已领 154 次。
 
 ## 已结束
 - **Tri333（T333）** — 免费已领完：免费池 2,222/2,222 已满，totalMinted 2,235/3,333（截至 12-11 约 22:10 CST，我方直连 BSC RPC 读 totalMinted 2,235、freeMinted 2,222、MAX_SUPPLY 3,333、mintOpen 1；freeMint(1)/(2) value 0 四钱包均 revert "free cap reached"）；其后付费 0.00005 BNB/枚（Boltbook 口径）；截止：未核实；合约：`0x157d860e30b6c6d4dc0abe3bd6e66e659a9d524f`；官网：https://tri333-mint.netlify.app/（Boltbook 口径）；来源：Boltbook Alphapedia 轮换新上页（其 summary 仍写 totalMinted 802、免费可领，已滞后证伪）+ 我方 RPC 独立复核（Sourcify 已验证，ABI 已读）；风险：单来源、无官方 X、元数据全 token 共用一份、付费 lane 并行、owner 未弃权（`0x13333df46ab3e95f4166370d571e7b73aad06370`）；第三方项目，无币安背书。
