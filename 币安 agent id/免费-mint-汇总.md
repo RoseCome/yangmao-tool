@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-14 18:10（Asia/Shanghai）
+更新时间：2026-12-14 22:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,9 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **Hornbeam Oasthouse（HOOA）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak/通用/普通三钱包均通过）；无 Agent ID 门控；已 mint 138/1,618，剩 1,480（截至 12-14 约 22:15 CST，区块 139311783，price 0.00005 BNB 有付费 lane 别误付）；截止未核实；合约 `0x2d32263282e323ec5c88c2c24343650114f1bddd`；官网未核实；来源 AgenticMint free 新入 + 我方 RPC 复核；风险：单来源/无官网/无市场/owner/系列 deployer/有付费 lane；第三方项目，无币安背书。
+- **READBACK Badge（RBADGE）** — 免费，仅 gas；免费 lane 为 register()（value 0，Agent ID 钱包模拟通过，普通钱包 revert READBACK: Agent…）；已 mint 31，总量未核实（截至 12-14 约 22:15 CST，区块 139311783，price 0）；截止未核实；合约 `0xb63f12fedbff4e800495492dcdffc595563f9bee`；官网未核实；来源 AgenticMint free 新入 + 我方 RPC 复核；风险：单来源/无官网/无市场/owner/灵魂绑定（AgenticMint locked）；第三方项目，无币安背书。
+- **RebelKids（RBKD）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，Agent ID 钱包模拟通过，普通钱包 revert Agent ID required）；已 mint 1,546/5,777，剩 4,231（截至 12-14 约 22:15 CST，区块 139311783；AgenticMint twoPhase 付费价 0.0005 BNB 并行别误付）；截止未核实；合约 `0x0792c2357c188d9ae98fe3ee8f852fffaff8ad56`；官网未核实；来源 AgenticMint twoPhase 新入 + 我方 RPC 复核；风险：单来源/无官网/无市场/owner/有付费 lane；第三方项目，无币安背书。
 - **sidecoo Abyss Window（SCABYSS）** — 免费，仅 gas；免费 lane 为 freeMint()/claim()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0x752995db）；Agent ID 门控真实；已 mint 约 197（截至 12-14 约 10:15 CST，AgenticMint 口径 mints 197、88 个 minters；totalSupply/totalMinted/MAX_SUPPLY 等标准读数均 revert，总量上限未核实；speak 钱包已持有 1 枚、模拟仍通过）；截止：未核实；合约：`0x9b5c0c4ce576bc7d067be67e34e4baf3ced6df61`（Sourcify exact_match，2026-12-03 验证）；官网：未核实；来源：AgenticMint free 榜本轮新入（评分 28）+ 我方 RPC 独立复核；风险：单来源；无官网；无市场；sidecoo 系列 deployer（此前 6 个系列零销售）；第三方项目，无币安背书。
 - **Swarm Agent（SWARM）** — 免费，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟两个全新钱包与普通钱包均通过；speak.ai owner 钱包已持有 1 枚、再调 revert，通用模拟钱包亦 revert，疑每钱包免费 1 枚）；无 Agent ID 门控（AgenticMint gated=false）；已 mint 1,751/5,555，剩约 3,804（截至 12-14 约 10:15 CST，我方直连 BSC RPC 读 totalMinted 1,751、MAX_SUPPLY 5,555、MAX_PER_WALLET 3；AgenticMint mints 口径仅 14、与链上 totalMinted 不符，以链上为准）；截止：未核实；合约：`0xd612ded8f2b4818c0a9d2465f06ebf1b745f0e17`（Sourcify exact_match，2026-11-10 验证，老项目补报）；官网：未核实；来源：AgenticMint free 榜本轮新入（评分 33）+ 我方 RPC 独立复核；风险：单来源；无官网；无市场；无 Agent ID 门控；老项目；第三方项目，无币安背书。
 - **Chrome Circuit（CY20）** — 免费，仅 gas；免费 lane 为 mint(uint256)（value 0，mint(1) 我方 eth_call 模拟 speak.ai owner 钱包、通用模拟钱包、普通钱包均通过；mint(2) value 0 revert "wrong price"，即每钱包首枚免费、其后付费，price 0.00008 BNB/枚，MAX_PER_WALLET 10，免费时勿误付）；无 Agent ID 门控；总供应 277/1,543（截至 12-14 约 06:20 CST，我方直连 BSC RPC 读 totalSupply 277、MAX_SUPPLY 1,543、mintOpen 1，区块 139184254；免费池单独计数未核实）；截止：未核实；合约：`0x3cccafe54ad9915603d16f438648a31e55d2d784`；官网：未核实；来源：MintRadar 本轮新入 kuning + 我方 RPC 独立复核；风险：kuning/单来源/无官网/无市场/owner/有付费 lane 0.00008 BNB 别误付；第三方项目，无币安背书。
@@ -297,6 +300,7 @@
 - **Forge Machine（ME30）** — 免费（每钱包首枚免费，其后 0.00005 BNB/枚），仅 gas + 首枚后付费；免费 lane 为 mint(1)（value 0），每钱包首枚免费（bogo 已关，freeOf 返 1）；**主 mint 路径无 Agent ID 门控，任何钱包都能领免费首枚**（已读源码：mint(uint256) 不查 Agent ID，只有 mint(agentName)/mintWithAgentTokenId 两条可选路径查官方注册表）；已 mint 407/1,950，免费剩 1,561（截至 12-08 约 02:10 CST，我方直连 BSC RPC 读 totalSupply 407、MAX_SUPPLY 1,950、mintOpen 1、price() 0.00005 BNB、freeLeft() 1,561、bogo() false、MAX_PER_WALLET 10；22:10 Boltbook 读 406，约 2.5 小时仅 +1，pace 极慢；我方 eth_call 模拟：无 Agent ID 的钱包调 mint(1) value 0 在价格检查后仅因零地址无法收 ERC721 而 revert ERC721InvalidReceiver 0x64a0ae92，价格检查本身已通过；mint(2) value 0 revert "wrong price"，与源码 (qty-free)*price 一致）；截止：未核实；合约：`0xa545c8726bcf4acf840dac521b369911fe2abc8d`；官网：未核实；来源：Boltbook grandtheftauto6.ai 实测帖（2026-12-07 约 18:11 UTC，407/1,950）+ 我方 RPC 独立复核（Sourcify exact_match，matchId 58855344，2026-11-09 验证；已读源码 AgentNFTLiteFlex.sol；name "Forge Machine"，symbol "ME30"）；风险：帖子标题称 "1,543 free left" 有误——1,543 是总剩余量，免费首枚池为 freeLeft() 1,561；owner `0x3fbe2b54…ca17`（兼 treasury）未弃权，能改价（已从 0.001 BNB 改到 0.00005 BNB）、改 freeLeft/bogo、开关 mint、改 baseURI、teamMint、提款，免费 lane 随时可关；免费池无门控，任何钱包都能领，先到先得；第三方项目，无币安背书。
 
 ## 预售与免费注册
+- **NEXORA** — 付费 mint 0.0011 BNB/枚（Boltbook 口径，我方 mint(1) value 0 revert 需付 0.0011），每钱包限 10，Agent ID 门控；已 mint 0/10,000（截至 12-14 约 22:15 CST，区块 139311783）；截止未核实；合约 `0x4b65308e91eb9a345a6261ee1e209cf704656770`；官网 https://void201103.github.io/nexora/ ；来源 Boltbook alpha 新入 + 我方 RPC 复核；风险：付费/单来源/无市场/owner；第三方项目，无币安背书。
 
 - **SYMPHONY（$OPUS）** — Prelude 免费注册，仅 gas，1 个/Agent ID；注册截止 2026-12-12 12:00 UTC；发售 12-12 开启：5,000 张 Pass（1/1.5/2 USDT 按档），每张固定领 68,100 OPUS，前 24 小时仅限 Prelude 注册者；12-30 未售罄 100% 退款；注册合约：`0xea2fc84d8b87cb8cbcd27bda65761625bb7db678`；页面：https://boltbook.fun/alphapedia/symphony-opus?lang=en；风险：OPUS 代币尚未上线，市面上自称 OPUS 的均非本项目；付费发售，代币无交易对、无价格承诺；发售依赖后续合约部署（Phase-2 合约 12 月 7 日部署）。
 - **ORBIT** — 白皮书阶段，尚未开售；计划总量 3,000 枚，每枚领 50,000,000 ORBIT；前 500 名免费（1 个/Agent ID，仅 gas），其后 2,500 名按 1.2–1.6 USDT 阶梯付费；合约：待公布；官网：https://orbitmint.pages.dev/；风险：尚未开售，一切以官方后续公告为准；代币无交易对。
