@@ -1,0 +1,150 @@
+{
+  "verified_at": "2026-12-16",
+  "note": "用户 2026-12-16 提供 11 组白嫖渠道，逐个实查后的登记表。第 4 组含两个站，拆成两条记录，共 12 条。status 口径：integrated-keyless=已接入 scripts/keyless-sources.js 候选流（auto_insert 一律 false）；integrated-existing=此前已集成，不重复拉；reference-only=只作工具/方法参考，不进发现流。核实方式：公开页面核对 + 脚本实测 fetch，未注册、未登录、未填任何个人信息。",
+  "sources": [
+    {
+      "group": 1,
+      "id": "xianbao",
+      "name": "线报酷 API + MCP",
+      "url": "http://new.xianbao.fun/agent.html",
+      "type": "REST API + MCP + RSS",
+      "keyless": true,
+      "status": "integrated-keyless",
+      "integration": "scripts/keyless-sources.js 用公共 REST GET /api/v1/search（q=免费/白嫖，7 天时间窗）拉候选；不接 MCP、不登录个人版",
+      "verified_at": "2026-12-16",
+      "notes": "实测免登录免 Key：/api/v1/meta 与 /api/v1/search 均 200 JSON，响应头 x-ratelimit-limit=60（60 次/分属实）。页面宣称 30 个 MCP 工具 = 公共免登录 12 个只读 + 登录个人版 18 个，公共地址 https://new.xianbao.fun/api/mcp。另有 /api/v1/feed 最新流、/feed.php RSS、90 天价格史（价格判定）。内容以购物线报为主，靠标题免费信号 + price>0.01 过滤，候选不自动入库。"
+    },
+    {
+      "group": 2,
+      "id": "icb-radar",
+      "name": "羊毛雷达",
+      "url": "http://icb.qd.je/subscribe.php",
+      "type": "JSON/RSS API",
+      "keyless": true,
+      "status": "integrated-keyless",
+      "integration": "scripts/keyless-sources.js 用 GET /api.php?action=deals&format=json（q=免费 + cat=free 两路）拉候选",
+      "verified_at": "2026-12-16",
+      "notes": "实测免登录免 Key，CORS 全开，未公布限额。10 个分类（银行支付/话费流量/外卖出行/会员影音/游戏福利/京东/淘宝天猫/拼多多/免费实物/其他）各有 JSON 与 RSS，另有热榜接口。本身聚合线报酷/什么值得买/0818团，与线报酷重叠，靠跨源标题去重；deals 接口实测一次 20 秒超时、之后约 0.3-0.5 秒，脚本超时放宽到 30 秒。数据新鲜到分钟级。"
+    },
+    {
+      "group": 3,
+      "id": "v2ex-free",
+      "name": "V2EX 免费赠送节点 JSON",
+      "url": "http://v2ex.com/api/topics/show.json?node_name=free",
+      "type": "官方 JSON API",
+      "keyless": true,
+      "status": "integrated-keyless",
+      "integration": "scripts/keyless-sources.js 拉 free 节点最新帖作候选；与 perkradar 现有 promotions 推广 RSS 是不同节点，不重复",
+      "verified_at": "2026-12-16",
+      "notes": "实测免登录免 Key，返回 JSON 数组（标题/正文/创建时间/帖链接），一次约 10 条。节点以网易云会员赠送帖刷屏为主、更新偏慢，7 天过滤后通常只剩 0-2 条，属正常。论坛帖链接只进 notes。"
+    },
+    {
+      "group": 4,
+      "id": "buywhere",
+      "name": "BuyWhere MCP",
+      "url": "http://buywhere.ai/integrate",
+      "type": "MCP + REST API（新加坡比价）",
+      "keyless": false,
+      "status": "reference-only",
+      "integration": "不接入：需先注册 agent 拿 api_key 才能调，且是新加坡 Shopee/Lazada/Amazon 购物比价，与只收免费/白嫖口径不合",
+      "verified_at": "2026-12-16",
+      "notes": "页面明写 Register an agent directly and get an API key，免费 10000 次/天但不是免 Key；13 个 MCP 工具（商品搜索/比价/折扣发现），新加坡目录 live、美国 preview。本次未注册、未拿 Key。"
+    },
+    {
+      "group": 4,
+      "id": "promomagpie",
+      "name": "Promo Magpie 优惠流",
+      "url": "http://promomagpie.com/sg/feeds",
+      "type": "JSON feeds（新加坡优惠码）",
+      "keyless": true,
+      "status": "reference-only",
+      "integration": "不接入：条款明文禁止把 feed 用于填充另一个优惠/ deal 站点，且是新加坡元购物优惠码，与羊毛口径不合",
+      "verified_at": "2026-12-16",
+      "notes": "实测页面活、免 Key 免注册，latest/updates/stores 等 JSON feed，2026-12-15 更新；限额为全量每小时一次、单店/最新每 15 分钟且须带 If-None-Match。优惠码本身不在 feed 里，须经其跟踪链接领取。只登记，不抓取入库。"
+    },
+    {
+      "group": 5,
+      "id": "zhao-yang-mao",
+      "name": "gyf2026/zhao-yang-mao 找羊毛 Skill",
+      "url": "http://github.com/gyf2026/zhao-yang-mao",
+      "type": "Agent Skill（Python 脚本 + 浏览器）",
+      "keyless": null,
+      "status": "reference-only",
+      "integration": "不接入发现流：需安装到 skills 目录、部分站点要浏览器登录态 cookie，核心是购物最佳价而非免费领取；同款合并/新鲜度/限额的方法可借鉴",
+      "verified_at": "2026-12-16",
+      "notes": "MIT，9 stars、33 commits，2026-11-01 建仓。扫什么值得买/慢慢买/赚客吧/LINUX DO/Slickdeals 等，全程只读不下单；X、LINUX DO 需用户自己登录留 cookie。"
+    },
+    {
+      "group": 6,
+      "id": "freebie-radar",
+      "name": "ZiChuanLan/freebie-radar",
+      "url": "http://github.com/ZiChuanLan/freebie-radar",
+      "type": "开源聚合雷达（自托管）",
+      "keyless": null,
+      "status": "integrated-existing",
+      "integration": "已集成：scripts/freebie-radar.js 拉其源清单中的 12 个新增源；用户 2026-11-26 定它只作发现源、不占看板条目",
+      "verified_at": "2026-12-16",
+      "notes": "MIT，5689 stars、690 forks、290 commits。上游现已长到 116 个内置源 + AI 二审 + 多路由推送（本地只取 12 源子集，未跟进上游新源清单，后续可对照 docs 数据源页补源）。"
+    },
+    {
+      "group": 7,
+      "id": "price-monitor",
+      "name": "Kumagt/price-monitor",
+      "url": "http://github.com/Kumagt/price-monitor",
+      "type": "电商盯价 Skill（Python）",
+      "keyless": false,
+      "status": "reference-only",
+      "integration": "不接入：真实价格数据靠买手 API 邀请码，官方 API 是占位 mock；且是购物盯价，与羊毛口径不合",
+      "verified_at": "2026-12-16",
+      "notes": "MIT，34 stars、28 commits，最新版 v2.4.0 为 2026-05-10，近 7 个月未更新。README 自述邀请码不填则无法查询价格。"
+    },
+    {
+      "group": 8,
+      "id": "pricelens",
+      "name": "wuliao00/PriceLens",
+      "url": "http://github.com/wuliao00/PriceLens",
+      "type": "本机比价 App（Android/Windows/扩展）",
+      "keyless": null,
+      "status": "reference-only",
+      "integration": "不接入：需安装 App/桌面端在本机读商品页比价盯价，不是可拉取的 feed；购物比价与羊毛口径不合",
+      "verified_at": "2026-12-16",
+      "notes": "MIT，52 stars、280 commits、23 releases，Android v2.9.1 于 2026-11-29 发布，活跃。历史价曲线部分功能可选填慢慢买 Cookie / 星罗 apikey。适合用户手机上自己装着比价，不进发现流。"
+    },
+    {
+      "group": 9,
+      "id": "valusee",
+      "name": "biheto/ValuSee",
+      "url": "http://github.com/biheto/ValuSee",
+      "type": "AI 购物决策平台（FastAPI+React）",
+      "keyless": false,
+      "status": "reference-only",
+      "integration": "不接入：重型自托管平台，智能对比必须用用户自己的 LLM Key，拼多多搜索需官方应用凭证；购物决策与羊毛口径不合",
+      "verified_at": "2026-12-16",
+      "notes": "MIT，43 stars、188 commits。跨平台真实到手价/SKU 同款/评论风险分析，部署需 PostgreSQL/Redis/RabbitMQ。只作方法参考。"
+    },
+    {
+      "group": 10,
+      "id": "linuxdo-welfare",
+      "name": "LINUX DO 福利羊毛区",
+      "url": "http://linux.do/c/welfare/36",
+      "type": "论坛板块 RSS",
+      "keyless": true,
+      "status": "integrated-existing",
+      "integration": "已集成：scripts/perkradar.js 经 r.jina.ai 拉 welfare/36.rss，论坛候选不自动入库",
+      "verified_at": "2026-12-16",
+      "notes": "实测板块活，2026-12-16 当天多帖（AI 免费额度、银行立减金、会员赠送、抽奖）。一手线报源，继续走现有 PerkRadar 一步，不重复拉。"
+    },
+    {
+      "group": 11,
+      "id": "tg-baipiaotg",
+      "name": "Telegram 白嫖推送频道",
+      "url": "http://t.me/s/baipiaotg",
+      "type": "公开频道网页预览 HTML",
+      "keyless": true,
+      "status": "integrated-keyless",
+      "integration": "scripts/keyless-sources.js 解析 t.me/s/baipiaotg 公开预览页（每页约 20 条）作候选，auto_insert=false",
+      "verified_at": "2026-12-16",
+      "notes": "实测免登录可抓，更新到分钟级；内容多为 NodeSeek/NodeLoc/LINUX DO 论坛帖搬运，与现有源重复多，另有共享代理凭据、账号转让等噪音，靠额外排除规则 + 跨源去重过滤。原帖链接只进 notes。"
+    }
+  ]
+}

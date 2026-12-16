@@ -80,12 +80,34 @@ docker compose up -d
 
 ## 关于自动发现（重要，如实说明）
 
-`scripts/discover.js` 目前是**占位实现**：它只会把当轮状态写为完成，不往库里写任何条目。
-原因：真正的自动发现需要在网上搜索、核对来源后才能入库，编造条目是绝不允许的。
-要让它真的自动发现，需要接一个有搜索能力的任务执行器（或人工跑一轮搜索核对后调用
-`POST /api/saveDiscoveredDeals` 入库，接口已实现，含去重、玩法推断、FDV 收益反推）。
+`scripts/discover.js` 自 2026-11-12 起是**真实实现**（不再是占位）：它拉 PerkRadar 的
+7 个固定公开源（LINUX DO 福利区、V2EX、Epic、NodeSeek、小众软件、果核剥壳、异次元，
+见 `scripts/perkradar.js`），按“只收免费/白嫖”标题规则筛选、去重后入库；
+论坛候选不自动入库，只写 `data/perkradar-candidates.json`，等 6 小时轮次核对官方领取页后再导入。
+空投、AI 额度等 PerkRadar 覆盖不到的内容，仍由 6 小时代理轮次自己搜索核对后调用
+`POST /api/saveDiscoveredDeals` 入库，接口已实现，含去重、玩法推断、FDV 收益反推。
 发现口径见 `crons/yangmao-6h-discovery.md`：只收免费/白嫖，空投是重点，英文来源为主，
 论坛内容可取但论坛链接不入库，不提交注册、不填用户手机号/邮箱、不用接码号。
+首轮实测：7 源共拉 143 条，通过筛选 9 条，自动入库 2 条——源站噪音大，每轮新增 0–2 条是正常的。
+
+## 免 Key 线报源与来源注册表（2026-12-16）
+
+用户提供的 11 组白嫖渠道已逐个实查，结论登记在 `data/source-registry.json`
+（名称、URL、类型、是否免 Key、状态、接入方式、核实日期、备注；第 4 组两个站拆成两条，共 12 条）。
+
+真正免登录免 Key 且与“只收免费/白嫖”口径相合的 4 个 feed 已接入
+`scripts/keyless-sources.js`，作为 `scripts/discover.js` 的第三步，
+候选写 `data/keyless-candidates.json`，全部 `auto_insert=false`、链接只进 notes，
+等核对官方领取页后再导入，不直接入库：
+
+- V2EX 免费赠送节点官方 JSON（与 PerkRadar 现有 promotions 推广 RSS 是不同节点）
+- 线报酷公共 REST 检索（免登录，限额 60 次/分；宣称的 30 个 MCP 工具含登录个人版 18 个，这里不用）
+- 羊毛雷达 icb.qd.je JSON（10 分类；本身聚合线报酷等，靠跨源标题去重）
+- Telegram 白嫖推送频道公开预览页（论坛帖搬运为主，噪音靠排除规则过滤）
+
+没接的：BuyWhere 要注册拿 API Key 且是新加坡购物比价；Promo Magpie 虽免 Key，
+但条款禁止把 feed 灌入其他优惠站；zhao-yang-mao / price-monitor / PriceLens / ValuSee
+是需安装或需 Key 的购物比价工具，只作参考。freebie-radar 与 LINUX DO 福利区此前已集成，不重复拉。
 
 ## 接口（27 个，POST /api/:action，JSON）
 
