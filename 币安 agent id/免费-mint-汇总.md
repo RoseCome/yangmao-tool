@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-17 02:10（Asia/Shanghai）
+更新时间：2026-12-17 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,7 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **Shadow Agent（SHDW）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert，Agent ID 门控真实；FREE_COUNT 1、priceOf(钱包,1)=0、priceOf(钱包,2)=0.0004 BNB，首枚免费、其后付费 0.0004 BNB/枚别误付，mint(2) value 0 revert）；已 mint 92/2,222，剩 2,130，MAX_PER_WALLET 15、agentGate 1、owner `0x99ef537adedc7398f0fddc7d82292cf7a214a7af`（截至 12-17 约 06:17 CST，区块 139759316，totalSupply/maxSupply/price 直读，Sourcify 源码已验证 ShadowNFT.sol:ShadowAgent）；截止未核实；合约 `0x61cf75ee3bd6ec844328627251a3e73b62dc9914`；官网未核实；来源 AgenticMint free 新入（评分 39）+ 我方 RPC 复核；风险：单来源/无官网/无市场/灵魂绑定/owner/有付费 lane 0.0004 BNB 别误付；第三方项目，无币安背书。
 - **NEKART（NEKART）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0x0d9ab13f，Agent ID 门控真实；mint(2) value 0 revert 0xa5cc3e35，首枚免费、其后疑付费别误付）；已 mint 964/10,000，剩 9,036，freeMinted 961，mintOpen 1、MAX_PER_WALLET 30、owner `0x7379ca652f68fd1daac11b7b87bb6b222fd129fa`（截至 12-17 约 02:20 CST，区块 139727387，totalSupply/totalMinted/MAX_SUPPLY/freeMinted/mintOpen 直读）；截止未核实；合约 `0x3fc442342a5289d10773ae585c6cb3dc4a37254e`；官网未核实；来源 AgenticMint free 新入（评分 2）+ Boltbook alphapedia nekart + 我方 RPC 复核；风险：无官网/无市场/灵魂绑定/owner/系列 deployer；第三方项目，无币安背书。
 - **AgentBadge（AGBADGE）** — 免费，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0x9ed3633c，Agent ID 门控真实）；每钱包 1 枚（AgenticMint 口径），已 mint 24/10,000，剩 9,976（截至 12-16 约 22:20 CST，区块 139696184，totalMinted/maxSupply 直读，owner() revert）；截止未核实；合约 `0x30092a529be35d6f4f839ac80de3260e885ec65e`；官网未核实；来源 AgenticMint free 新入（评分 34）+ 我方 RPC 复核；风险：单来源/无官网/无市场/灵魂绑定（locked，不可转让）；第三方项目，无币安背书。
 - **CharMasks Veiled Mask（VEILED）** — 免费，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xbb277128，Agent ID 门控真实；AgenticMint calldata 0x8ab53447 模拟亦通过）；每钱包 2 枚（AgenticMint 口径），已 mint 502，总量未核实，mintOpen 1、owner 为零地址（截至 12-16 约 22:20 CST，区块 139696184，totalSupply/mintOpen/owner 直读）；截止未核实；合约 `0xde2a9fd11997b10a2713b58629fdcefdae62ea28`；官网未核实；来源 AgenticMint free 新入（评分 42）+ 我方 RPC 复核；风险：单来源/无官网/无市场；第三方项目，无币安背书。
