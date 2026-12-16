@@ -89,6 +89,9 @@ docker compose up -d
 发现口径见 `crons/yangmao-6h-discovery.md`：只收免费/白嫖，空投是重点，英文来源为主，
 论坛内容可取但论坛链接不入库，不提交注册、不填用户手机号/邮箱、不用接码号。
 首轮实测：7 源共拉 143 条，通过筛选 9 条，自动入库 2 条——源站噪音大，每轮新增 0–2 条是正常的。
+2026-12-16 合并 GitHub 版空投多源步（airdrops.io 多页 + TG airdrops_io/airdropalertcom/zuanke8）
+为发现脚本第四步：入库先试服务端 `saveDiscoveredDeals`，服务端不在时写 `data/airdrop-candidates.json`
+等核对，不算失败；四步各自失败隔离，`discovery_runs` 结尾统一更新一次。
 
 ## 免 Key 线报源与来源注册表（2026-12-16）
 
