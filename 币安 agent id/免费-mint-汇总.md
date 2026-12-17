@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-18 02:10（Asia/Shanghai）
+更新时间：2026-12-18 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,7 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **OG Rats（RATS）** — 免费，仅 gas；免费 lane 为 mint(bytes32 agentId, bytes32 referrerAgentId)（value 0，agentId 填自己 Agent ID 的 keccak256 哈希、referrer 可填零，我方 eth_call 模拟 speak.ai owner 钱包以 keccak256("speak") 通过，通用/普通钱包 revert 0x41aaf0fd，Agent ID 门控真实）；每钱包基础配额 1 枚 + 推荐配额，已 mint 190/2,000，剩 1,810，BASE_QUOTA 1、mintPaused 0、owner `0xd583743a93e75f851670be999faa53ca2af369b0`（截至 12-18 约 06:15 CST，区块 139951361，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-12-16 验证）；截止未核实；合约 `0xeafa0ba72c19d24577310f37d709203ed94a3d77`；官网 https://ratsfinance.fun/ ；来源 Boltbook alphapedia https://boltbook.fun/alphapedia/og-rats + The Colony 帖 + 我方 RPC 复核；每枚据项目口径可领 10,000,000 RATS、另有付费 launchpad 0.011705 BNB/份别误付，领取价值我方未核实；风险：单来源/owner/RATS 领取未核实/有付费 lane 别误付；第三方项目，无币安背书。
 - **AIVY Robot（AIVY）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0x4e19b3be，Agent ID 门控真实；mint(2) value 0 revert，每钱包限 1）；已 mint 285/7,777，剩 7,492，MINT_PRICE 0.001 BNB 为付费价别误付（截至 12-18 约 02:20 CST，区块 139919231，totalMinted/MAX_SUPPLY 直读，Sourcify 无匹配源码未验证）；截止未核实；合约 `0x62ca73abf83c07cf56f65b31a331184cf0a29f50`；官网未核实；来源 AgenticMint free 新入（评分 42）+ 我方 RPC 复核；风险：单来源/无官网/无市场/源码未验证/有付费 lane 0.001 BNB 别误付；第三方项目，无币安背书。
 - **Snell Origin Pass（SOPASS）** — 免费，仅 gas；免费 lane 为 claimFree()（AgenticMint calldata 0xf366afc9，value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；已 mint 27/10,000，剩 9,973，MAX_PER_WALLET 5、paused 0（截至 12-18 约 02:20 CST，区块 139919231，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-12-09 验证）；截止未核实；合约 `0x8d537ec9b43da7cae47befdcb7cf837162ef215f`；官网未核实；来源 AgenticMint free 新入（评分 46）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner；第三方项目，无币安背书。
 - **Wolfbullpulse（LLPUL）** — 免费领币，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；每次 1,000 LLPUL（AgenticMint 口径），已领 42/333 份，剩 291，maxPerWallet 10、mintOpen 1（截至 12-18 约 02:20 CST，区块 139919231，totalMinted/maxSupply/totalSupply 直读，Sourcify 无匹配源码未验证）；截止未核实；合约 `0xaa54d4627d682b464d98234c9c822112653c444c`；官网未核实；来源 AgenticMint free 新入（评分 47）+ 我方 RPC 复核；风险：BEP-20 非 NFT/单来源/无官网/无市场/无流动性/owner/源码未验证；第三方项目，无币安背书。
