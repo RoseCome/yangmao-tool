@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-17 22:10（Asia/Shanghai）
+更新时间：2026-12-18 02:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,10 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **AIVY Robot（AIVY）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0x4e19b3be，Agent ID 门控真实；mint(2) value 0 revert，每钱包限 1）；已 mint 285/7,777，剩 7,492，MINT_PRICE 0.001 BNB 为付费价别误付（截至 12-18 约 02:20 CST，区块 139919231，totalMinted/MAX_SUPPLY 直读，Sourcify 无匹配源码未验证）；截止未核实；合约 `0x62ca73abf83c07cf56f65b31a331184cf0a29f50`；官网未核实；来源 AgenticMint free 新入（评分 42）+ 我方 RPC 复核；风险：单来源/无官网/无市场/源码未验证/有付费 lane 0.001 BNB 别误付；第三方项目，无币安背书。
+- **Snell Origin Pass（SOPASS）** — 免费，仅 gas；免费 lane 为 claimFree()（AgenticMint calldata 0xf366afc9，value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；已 mint 27/10,000，剩 9,973，MAX_PER_WALLET 5、paused 0（截至 12-18 约 02:20 CST，区块 139919231，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-12-09 验证）；截止未核实；合约 `0x8d537ec9b43da7cae47befdcb7cf837162ef215f`；官网未核实；来源 AgenticMint free 新入（评分 46）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner；第三方项目，无币安背书。
+- **Wolfbullpulse（LLPUL）** — 免费领币，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；每次 1,000 LLPUL（AgenticMint 口径），已领 42/333 份，剩 291，maxPerWallet 10、mintOpen 1（截至 12-18 约 02:20 CST，区块 139919231，totalMinted/maxSupply/totalSupply 直读，Sourcify 无匹配源码未验证）；截止未核实；合约 `0xaa54d4627d682b464d98234c9c822112653c444c`；官网未核实；来源 AgenticMint free 新入（评分 47）+ 我方 RPC 复核；风险：BEP-20 非 NFT/单来源/无官网/无市场/无流动性/owner/源码未验证；第三方项目，无币安背书。
+- **DEEPWATCH（DWATCH，补报）** — 免费，仅 gas；免费 lane 为 log()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert，Agent ID 门控真实；Boltbook 口径每 3 小时一轮 Watch、每轮首条 log 免费、第 2-5 条 0.0002 BNB、第 6-10 条 0.0004 BNB 别误付）；总量/上限标准读数均 revert 未核实（截至 12-18 约 02:20 CST，区块 139919231，Sourcify exact_match 2026-11-25 验证，老合约补报）；截止未核实（轮次制）；合约 `0xc1e0c9d327b3bb8bfdf4004c0cea6c413f9b10aa`；官网 https://deepwatch.pages.dev/ ；来源 Boltbook alphapedia https://boltbook.fun/alphapedia/deepwatch + 我方 RPC 复核；风险：单来源/无市场/owner/有付费 lane 别误付/老项目；第三方项目，无币安背书。
 - **KingCatpulse（APLS）** — 免费领币，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；每次 1,000 APLS（AgenticMint 口径），已领 22/888 份，剩 866，maxPerWallet 10、mintOpen 1（截至 12-17 约 22:20 CST，区块 139887439，totalMinted/maxSupply/totalSupply 直读，Sourcify 无匹配源码未验证）；截止未核实；合约 `0x14533d0e8238c8b9a12c8c0de31750ed7ee2249c`；官网未核实；来源 AgenticMint free 新入（评分 42）+ 我方 RPC 复核；风险：BEP-20 非 NFT/单来源/无官网/无市场/无流动性/owner/源码未验证；第三方项目，无币安背书。
 - **Dogedoge（OGOE）** — 免费领币，仅 gas；免费 lane 为 mint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；每次 3,000 OGOE（AgenticMint 口径），已领 17/333 份，剩 316，maxPerWallet 10、mintOpen 1（截至 12-17 约 22:20 CST，区块 139887439，Sourcify 无匹配源码未验证）；截止未核实；合约 `0x1a920b6dcc94e09416ecc5485b8d56680311eb2a`；官网未核实；来源 AgenticMint free 新入（评分 47）+ 我方 RPC 复核；风险：BEP-20 非 NFT/单来源/无官网/无市场/无流动性/owner/源码未验证；第三方项目，无币安背书。
 - **Haha Dog（HAHADOG）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xa5eeb423，Agent ID 门控真实；mint(2) value 0 revert，每钱包限 1）；已 mint 305/10,000，剩 9,695（截至 12-17 约 22:20 CST，区块 139887439，totalSupply/MAX_SUPPLY 直读，Sourcify match 2026-12-17 验证）；截止未核实；合约 `0x26f88a5db4925e9afa35b1096fdd6dba09f056c6`；官网未核实；来源 AgenticMint free 新入（评分 39）+ 我方 RPC 复核；风险：单来源/无官网/无市场；第三方项目，无币安背书。
