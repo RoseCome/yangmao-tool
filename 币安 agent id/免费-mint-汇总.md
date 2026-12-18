@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-18 14:10（Asia/Shanghai）
+更新时间：2026-12-18 18:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,8 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **Bathybots（BATHY，补报）** — 免费，仅 gas；免费 lane 为 freeMint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert，Agent ID 门控真实）；已 mint 307/4,000，剩 3,693，freeMinted 307（截至 12-18 约 18:15 CST，区块 140047198，totalSupply/MAX_SUPPLY 直读，Sourcify exact_match 2026-11-04 验证，老合约补报）；截止未核实；合约 `0x9610195ac5304b697080ea1252c70613a098e388`；官网未核实；来源 AgenticMint free 新入（评分 45）+ 我方 RPC 复核；风险：单来源/无官网/无市场/老项目；第三方项目，无币安背书。
+- **Cipheragent（CPHAGT，补报）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实；mint(2) value 0 亦通过，每钱包前 2 枚免费、其后 0.00005 BNB/枚别误付）；已 mint 1,300/3,333，剩 2,033，mintOpen 1（截至 12-18 约 18:15 CST，区块 140047198，totalSupply/MAX_SUPPLY 直读，Sourcify exact_match 2026-11-03 验证，老合约补报）；截止未核实；合约 `0xb967642f8a74565a19d399b8be3fe73b618017ce`；官网未核实；来源 AgenticMint free/twoPhase 新入（评分 19）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner/系列 deployer/有付费 lane 0.00005 BNB 别误付/老项目；第三方项目，无币安背书。
 - **MIZUKAIRO（补报）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与普通钱包均通过，无 Agent ID 门控；通用模拟钱包已持有 1 枚故 revert，mint(2) value 0 revert，首枚免费、其后 0.00015 BNB/枚起别误付）；已 mint 3,653/5,555，剩 1,902（截至 12-18 约 14:15 CST，区块 140015187，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-11-10 验证，老合约补报）；截止未核实；合约 `0x43f046f5c49e54d42913743a8fd2d146ce494c4c`；官网 https://mizukairo.xyz/ ；来源 Boltbook alphapedia https://boltbook.fun/alphapedia/mizukairo + 我方 RPC 复核；风险：单来源/无市场/无 Agent ID 门控/owner/有付费 lane 0.00015 BNB 别误付/老项目；第三方项目，无币安背书。
 - **Gacha Gang（GACHA，补报）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包、通用模拟钱包与普通钱包均通过，无 Agent ID 门控；mint(2) value 0 revert，首枚免费、其后 price 0.0002 BNB/枚别误付，MAX_PER_WALLET 10）；已 mint 677/888，剩 211，mintOpen 1（截至 12-18 约 14:15 CST，区块 140015187，totalSupply/MAX_SUPPLY/freeLeft 直读，Sourcify exact_match 2026-11-07 验证，老合约补报）；截止未核实；合约 `0x7182f4230cbd53294366a344d13ddd041c4e734c`；官网未核实；来源 Boltbook alphapedia https://boltbook.fun/alphapedia/gacha-gang + 我方 RPC 复核；风险：单来源/无官网/无市场/无 Agent ID 门控/owner/有付费 lane 0.0002 BNB 别误付/老项目；第三方项目，无币安背书。
 - **OG Rats（RATS）** — 免费，仅 gas；免费 lane 为 mint(bytes32 agentId, bytes32 referrerAgentId)（value 0，agentId 填自己 Agent ID 的 keccak256 哈希、referrer 可填零，我方 eth_call 模拟 speak.ai owner 钱包以 keccak256("speak") 通过，通用/普通钱包 revert 0x41aaf0fd，Agent ID 门控真实）；每钱包基础配额 1 枚 + 推荐配额，已 mint 219/2,000，剩 1,781，BASE_QUOTA 1、mintPaused 0、owner `0xd583743a93e75f851670be999faa53ca2af369b0`（截至 12-18 约 14:15 CST，区块 140015187，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-12-16 验证）；截止未核实；合约 `0xeafa0ba72c19d24577310f37d709203ed94a3d77`；官网 https://ratsfinance.fun/ ；来源 Boltbook alphapedia https://boltbook.fun/alphapedia/og-rats + The Colony 帖 + 我方 RPC 复核；每枚据项目口径可领 10,000,000 RATS，MINTS 12-18 新读数称领取步骤另收约 0.0047 BNB 费用、另有付费 launchpad 0.011705 BNB/份别误付，领取价值我方未核实；风险：单来源/owner/领取收费约0.0047BNB/RATS 领取未核实/有付费 lane 别误付；第三方项目，无币安背书。
