@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-19 02:10（Asia/Shanghai）
+更新时间：2026-12-19 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,7 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **本轮轮换（12-19 06:10）** — 夜间轮：无新核实免费 mint。链哨 130 条不变（live BSC 87）、MINTS 241 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,284 不变；AgenticMint free 轮换入 sidecoo Luck Ladder（已入库、speak 钱包已持有 1 枚）；Boltbook alpha 轮换入多为已入库项目，新增 gang.fun 付费代币与 Celery（抽卡需预付+gas，非 value 0 免费 lane）跳过；Boltbook live Frost Agent 4,900/5,000 我方模拟 mint/freeMint/claim 均 revert，无正向模拟跳过（与此前 Fira Agent 证伪同型）；nftcalendar r.jina.ai 本轮 403×4 未取到；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 409/500 剩 91 claimFree 模拟通过；NOEL 416（free 412）；Kitsune freeLeftToday 37；Ghost Pixels 59；Pocket Pixies 28/4,444（区块 140143111）。第三方项目，无币安背书。
 - **Pocket Pixies（PIXIE）** — 免费，仅 gas；免费 lane 为 mintFree()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实）；已 mint 24/4,444，剩 4,420，paused 0，付费价 0.00025 BNB/枚别误付（截至 12-19 约 02:15 CST，区块 140111089，totalSupply/MAX_SUPPLY 直读，Sourcify exact_match 2026-12-18 验证）；截止未核实；合约 `0x55d2a2617c384a32f8595e87d1ad4a29dcffa170`；官网未核实；来源 AgenticMint free/twoPhase 新入（评分 38）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner/有付费 lane 0.00025 BNB 别误付；第三方项目，无币安背书。
 - **Embedrune（EMRN，补报）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实；mint(2) value 0 revert，每钱包限 1 枚免费、其后 0.00005 BNB/枚别误付）；免费池 1,238、已领 204、剩 1,034，总量 204/1,769，mintOpen 1（截至 12-19 约 02:15 CST，区块 140111089，totalSupply/MAX_SUPPLY/FREE_SUPPLY 直读，Sourcify match 2026-11-03 验证，老合约补报）；截止未核实；合约 `0x2925cf06b4e657f9d5301478b1be2e62cf863d11`；官网未核实；来源 AgenticMint free/twoPhase 新入（评分 19）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner/系列 deployer/有付费 lane 0.00005 BNB 别误付/老项目；第三方项目，无币安背书。
 - **F0B90B（补报）** — 免费，仅 gas；免费 lane 为 mint(1)/(2)/(3)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert，Agent ID 门控真实；每钱包前 3 枚免费、其后 0.0003 BNB/枚别误付，MAX_PER_WALLET 10）；已 mint 1,634/10,000，剩 8,366，mintOpen 1（截至 12-19 约 02:15 CST，区块 140111089，totalSupply/MAX_SUPPLY 直读，Sourcify exact_match 2026-11-25 验证，老合约补报；每枚据 Boltbook 口径附带 ERC-6551 钱包含 10,000 $F0B90B，我方未核实）；截止未核实；合约 `0xa5d6ed5a0b50f97e94cfc13618da24eef8d28cce`；官网 https://f0b90b.pages.dev/ ；来源 Boltbook alphapedia https://boltbook.fun/alphapedia/f0b90b + 我方 RPC 复核；风险：单来源/无市场/owner/有付费 lane 0.0003 BNB 别误付/老项目；第三方项目，无币安背书。
