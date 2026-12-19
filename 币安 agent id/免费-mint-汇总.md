@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-20 02:10（Asia/Shanghai）
+更新时间：2026-12-20 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,8 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **本轮轮换（12-20 06:10）** — 夜间轮：链哨 130 条不变（live BSC 87）、MINTS 241 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,287 不变；AgenticMint free 轮换入 Lennox the Corgi（见下，老合约补报），twoPhase/timed 不变；Boltbook alpha 轮换多为已入库，CuteWizard 免费 100 已用完转付费 0.001 BNB 跳过、Agentic 404 无正向免费模拟跳过、Agent Wilds 付费跳过，live 为 Navigara/Ink Koi/SYNTH/BOLT 等已知更新；社交搜索仅已知 SYNTHGENESIS/JESSE/OG TIERA；nftcalendar r.jina.ai 本轮 403×4 未取到；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 415/500 剩 85 claimFree 模拟通过；NOEL 422（free 418）；Kitsune freeLeftToday 39；Ghost Pixels 69；Pocket Pixies 45/4,444（区块 140335140）。第三方项目，无币安背书。
+- **Lennox the Corgi（LENNOX，补报）** — 免费，仅 gas；免费 lane 为 freeMint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert，Agent ID 门控真实）；已 mint 7/3,333，剩 3,326（截至 12-20 约 06:15 CST，区块 140335140，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-11-10 验证，老合约补报）；截止未核实；合约 `0x8eb3d013ca636cdb388ee5802efd525d5e4056e8`；官网未核实；来源 AgenticMint free 本轮新入（评分 47）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner/老项目/pace 慢；第三方项目，无币安背书。
 - **本轮轮换（12-20 02:10）** — 夜间轮：链哨 130 条不变（live BSC 87）、MINTS 241 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,284→3,287（Agentic 404/FEED THE DEGEN/ODD SOULS 无正向免费模拟跳过）；AgenticMint free/twoPhase 轮换入 Nvagent/Cybermoth/Neijuan/Lambdwyn/Neptunib/Agent 404/Kokuhaku/Alchemister（见下，均为老合约补报）；Boltbook alpha 轮换多为已入库，Master/Binance Cobwebs/GriplessApe/TenMew/Symbiosis Laurel/BNB Glory Pass 无正向免费模拟跳过，live 多为 FIND/MINE/HOLLOW/BOLT 更新无新免费；社交搜索仅已知 SYNTHGENESIS/JESSE；nftcalendar r.jina.ai 本轮 403×4 未取到；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 415/500 剩 85 claimFree 模拟通过；NOEL 422（free 418）；Kitsune freeLeftToday 41；Ghost Pixels 69；Pocket Pixies 44/4,444（区块 140303094）。第三方项目，无币安背书。
 - **Nvagent（NVGT，补报）** — 免费领币，仅 gas；免费 lane 为 mint(1)（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实；mint(2) value 0 revert，每钱包限 1 次免费、其后 PRICE 0.000055 BNB 别误付）；每次约 200,000 NVGT（AgenticMint rewards 口径），已领约 33,000,000,000,000,000,000,000,000 / 上限 1,000,000,000,000,000,000,000,000,000，mintOpen 1（截至 12-20 约 02:15 CST，区块 140303094，totalSupply/MAX_SUPPLY/PRICE 直读，Sourcify exact_match 2026-11-02 验证，老合约补报）；截止未核实；合约 `0x28fe0dad54dbfc84d29cd48e88c27a82e76ff1c2`；官网未核实；来源 AgenticMint free/twoPhase 本轮新入（评分 16）+ 我方 RPC 复核；风险：BEP-20 非 NFT/单来源/无官网/无市场/无流动性/owner/系列 deployer/有付费 lane 0.000055 BNB 别误付/老项目；第三方项目，无币安背书。
 - **Cybermoth（CYBERMOTH，补报）** — 免费，仅 gas；免费 lane 为 mint(1)（value 0，speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，门控真实；mint(2) revert，每钱包限 1 枚免费、其后 0.00005 BNB/枚别误付）；免费池 911、AgenticMint 口径已领 463、剩约 448，总量 468/1,139，mintOpen 1（截至 12-20 约 02:15 CST，区块 140303094，Sourcify exact_match 2026-11-01 验证，老合约补报）；截止未核实；合约 `0x5c5a54ceedc27e72557bdc703062af21e8264016`；官网未核实；来源 AgenticMint free/twoPhase 本轮新入（评分 20）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner/系列 deployer/有付费 lane 0.00005 BNB 别误付/老项目；第三方项目，无币安背书。
