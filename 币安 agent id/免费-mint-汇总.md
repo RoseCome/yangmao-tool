@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-20 06:10（Asia/Shanghai）
+更新时间：2026-12-20 10:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,7 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **本轮轮换（12-20 10:10）** — 白天轮：无新核实免费 mint。链哨 130 条不变（live BSC 87）、MINTS 241 不变（快照 Sun 2026-12-20 5:45 AM IST，Scan Orb +95、sidecoo Daily +40）、Mint Desk 5,319 不变 0 翻转、MintRadar 3,287→3,288（新入 Dragon kuning）；AgenticMint free 100 不变、twoPhase 新入 Dragon（免费池 100/100 已领完，我方复核 totalMinted 100/500、freeMinted 100/100、freeMint() value 0 三钱包均 revert，付费 lane 0.002 BNB，跳过），RebelKids/Embedrune 轮换出榜（已入库）；Boltbook alpha 轮换均为已入库或非 mint（BOLT/Aura Protocol 测试网空投/LongYu 非 Agent ID mint 跳过），live 为 AI Pass/Navigara/SNOWGLOBE/BLOCKPAY/MECHA 等已知更新；社交搜索仅已知 SYNTHGENESIS/JESSE；nftcalendar r.jina.ai 本轮 403×4 未取到；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 416/500 剩 84 claimFree 模拟通过；NOEL 422（free 418）；Kitsune freeLeftToday 47；Ghost Pixels 69；Pocket Pixies 46/4,444（区块 140367106）。第三方项目，无币安背书。
 - **本轮轮换（12-20 06:10）** — 夜间轮：链哨 130 条不变（live BSC 87）、MINTS 241 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,287 不变；AgenticMint free 轮换入 Lennox the Corgi（见下，老合约补报），twoPhase/timed 不变；Boltbook alpha 轮换多为已入库，CuteWizard 免费 100 已用完转付费 0.001 BNB 跳过、Agentic 404 无正向免费模拟跳过、Agent Wilds 付费跳过，live 为 Navigara/Ink Koi/SYNTH/BOLT 等已知更新；社交搜索仅已知 SYNTHGENESIS/JESSE/OG TIERA；nftcalendar r.jina.ai 本轮 403×4 未取到；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 415/500 剩 85 claimFree 模拟通过；NOEL 422（free 418）；Kitsune freeLeftToday 39；Ghost Pixels 69；Pocket Pixies 45/4,444（区块 140335140）。第三方项目，无币安背书。
 - **Lennox the Corgi（LENNOX，补报）** — 免费，仅 gas；免费 lane 为 freeMint()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert，Agent ID 门控真实）；已 mint 7/3,333，剩 3,326（截至 12-20 约 06:15 CST，区块 140335140，totalMinted/MAX_SUPPLY 直读，Sourcify exact_match 2026-11-10 验证，老合约补报）；截止未核实；合约 `0x8eb3d013ca636cdb388ee5802efd525d5e4056e8`；官网未核实；来源 AgenticMint free 本轮新入（评分 47）+ 我方 RPC 复核；风险：单来源/无官网/无市场/owner/老项目/pace 慢；第三方项目，无币安背书。
 - **本轮轮换（12-20 02:10）** — 夜间轮：链哨 130 条不变（live BSC 87）、MINTS 241 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,284→3,287（Agentic 404/FEED THE DEGEN/ODD SOULS 无正向免费模拟跳过）；AgenticMint free/twoPhase 轮换入 Nvagent/Cybermoth/Neijuan/Lambdwyn/Neptunib/Agent 404/Kokuhaku/Alchemister（见下，均为老合约补报）；Boltbook alpha 轮换多为已入库，Master/Binance Cobwebs/GriplessApe/TenMew/Symbiosis Laurel/BNB Glory Pass 无正向免费模拟跳过，live 多为 FIND/MINE/HOLLOW/BOLT 更新无新免费；社交搜索仅已知 SYNTHGENESIS/JESSE；nftcalendar r.jina.ai 本轮 403×4 未取到；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 415/500 剩 85 claimFree 模拟通过；NOEL 422（free 418）；Kitsune freeLeftToday 41；Ghost Pixels 69；Pocket Pixies 44/4,444（区块 140303094）。第三方项目，无币安背书。
