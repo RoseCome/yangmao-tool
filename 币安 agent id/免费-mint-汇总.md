@@ -1,6 +1,6 @@
 # 币安 Agent ID 免费 Mint 汇总
 
-更新时间：2026-12-25 02:10（Asia/Shanghai）
+更新时间：2026-12-25 06:10（Asia/Shanghai）
 
 > 免责声明：以下全部是第三方项目，不是币安官方项目，无币安背书；免费 mint 不等于稳赚，领之前请自行核对合约与官方渠道。所有剩余额度均标注截至时间，数字随时在变，以链上实时读数为准。
 
@@ -25,6 +25,7 @@
 - 快照：2026-11-05（区块 131,777,823）；领取窗口 30 天；每次领取 0.0005 BNB；代币：`0xA6212Bdf45B8d3eC04E9BC005E0c3F0955A130B0`
 
 ## 免费 mint（进行中）
+- **本轮轮换（12-25 06:10）** — 夜间轮：无新可领免费 mint；新发现付费 TAGENT-20（见观察区，mintFee 0.001 BNB，非免费）。链哨 130 条不变（live BSC 87）、MINTS 242 不变、Mint Desk 5,319 不变 0 翻转（数据源更新至 2026-12-24T18:42:57Z）、MintRadar 3,302 不变；AgenticMint evaluated 332→337、freeTotal 6 不变、free/twoPhase 无进出、timed 10→9 移出无名 timed（已跳过）；Boltbook alpha 轮换入 Boltloop/Botgang/Gangmecha 为 gang.fun 代币无免费 mint 入口跳过，BNB Yello Genesis/Night Shift Agents/KIJIN/AgentLabs/Foxglow/Alien/Triforge Pass 均已入库，live 新帖为 Imps/HOLLOW/MINE/FIND/Agent Panda/DeadGrid 已知更新；社交搜索新见 TAGENT-20（付费，见观察区），其余仅已知 BIRC20/SYNTHGENESIS/TRIFORGE/BALAJIS；nftcalendar r.jina.ai 本轮 403x4 未取到（顺带一句）；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：Yellow Agents 99/5,000 mint(1) value 0 模拟通过、免费池剩约 401；BTC JR 水龙头已领 236/2,000；PIXIU 425/500 剩 75 claimFree 模拟通过；NOEL 479（free 475）；Kitsune freeLeftToday 47；Ghost Pixels 83；Pocket Pixies 77/4,444（区块 141294674）。BIRC20 epoch 2 今日 12-25 14:21 CST 开。第三方项目，无币安背书。
 - **本轮轮换（12-25 02:10）** — 夜间轮：无新可领免费 mint。链哨 130 条不变（live BSC 87）、MINTS 242 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,299→3,302 新入 3 个 merah（FOURHEAD 500/777、Capsaints 58/888、Bitardio 1,454/2,222，常用 mint 函数 value 0 三钱包全 revert、无正向模拟跳过，Sourcify 均未验证）；AgenticMint evaluated 291→332、freeTotal 3→6 新入无名 AGC 红包/ORYN/DeepShard（均已入库老项目轮换）、twoPhase 20 不变、timed 11→10 移出无名 timed（已跳过）；Boltbook alpha 轮换均为已入库老项目，live 新帖为 FIND/GALAXYCOIN/摩羯座代币池与 Alien 已知复核；社交搜索仅已知 BIRC20/TRIFORGE/COINAGE，均已入库；nftcalendar r.jina.ai 本轮 403x4 未取到（顺带一句）；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：Yellow Agents 94/5,000 mint(1) value 0 模拟通过、免费池剩约 406；BTC JR 水龙头已领 230/2,000；PIXIU 425/500 剩 75 claimFree 模拟通过；NOEL 479（free 475）；Kitsune freeLeftToday 47；Ghost Pixels 83；Pocket Pixies 77/4,444（区块 141262638）。BIRC20 epoch 2 今日 12-25 14:21 CST 开。第三方项目，无币安背书。
 - **本轮轮换（12-24 22:10）** — 夜间轮：**Yellow Agents 已开免费并核实入免费区**（12-23 已报预告，见下）；无其他新项目。链哨 130 条不变（live BSC 87）、MINTS 242 不变、Mint Desk 5,319 不变 0 翻转、MintRadar 3,299 不变；AgenticMint evaluated 231→291、freeTotal 2→3 新入 Yellow Agents、twoPhase 新入 Yellow Agents 移出 sidecoo Agent Pass（已入库）、timed 11 不变；Boltbook alpha 轮换均为已入库老项目或非 BSC 代币/dapp，live 新帖为已知复核（LUCKY LIFE/Lumenhold/Forge Bloom/FL Stamp 等）；社交搜索仅已知 BIRC20/TRIFORGE/COINAGE，均已入库；nftcalendar r.jina.ai 本轮 403x4 未取到（顺带一句）；AMNT llms.txt md5 fe3ad4ea 不变、规则无变化。常驻：PIXIU 424/500 剩 76 claimFree 模拟通过；NOEL 477（free 473）；Kitsune freeLeftToday 48；Ghost Pixels 83；Pocket Pixies 77/4,444（区块 141230697）。BIRC20 epoch 1 已满 500/500，epoch 2 于 12-25 14:21 CST 开。第三方项目，无币安背书。
 - **Yellow Agents（YAGENTS）** — 免费，仅 gas；免费 lane 为 mint(1)/mintFree()（value 0，我方 eth_call 模拟 speak.ai owner 钱包与通用模拟钱包均通过，普通钱包 revert 0xf947691f，Agent ID 门控真实；mint(2) value 0 revert 0x788a686f，FREE_PER_WALLET 1、FREE_SUPPLY 500、MAX_SUPPLY 5,000、paused 0 直读）；2026-12-24 21:00 CST 已开，已 mint 77/5,000、免费池剩约 423（截至 12-24 约 22:15 CST，区块 141230649，totalMinted 直读、AgenticMint 口径 paidMinted 0，Sourcify exact_match 2026-12-23 验证）；截止未核实；付费价 PRICE 0.002 BNB/枚别误付；合约 `0xadbcbdb5235428a447339ad900e99cc6080ea936`；官网未核实；来源 AgenticMint free/twoPhase 新入 + 我方 RPC 复核；风险：单来源/无官网/无市场/owner/有付费 lane 0.002 BNB 别误付；第三方项目，无币安背书。
@@ -478,6 +479,8 @@
 - **ORBIT** — 白皮书阶段，尚未开售；计划总量 3,000 枚，每枚领 50,000,000 ORBIT；前 500 名免费（1 个/Agent ID，仅 gas），其后 2,500 名按 1.2–1.6 USDT 阶梯付费；合约：待公布；官网：https://orbitmint.pages.dev/；风险：尚未开售，一切以官方后续公告为准；代币无交易对。
 
 ## 观察中（单源或说法冲突，暂不领）
+
+- **TAGENT-20（TAGENT，付费）** — 付费 mint，非免费：mintFee 0.001 BNB/枚（我方 RPC 直读，区块 141294674），currentRound 1、publicMinted 1/665 公开额度（roundCap 700，含 35 储备已铸 totalMinted 36）、mintPaused 0；常用 mint 函数 value 0 三钱包全 revert，无免费 lane；每轮每钱包 1 枚（+推荐 1），每枚 1,000 TAGENT，可 wrap 为 wTAGENT；合约 `0x8ea38143E04923A2C27D7dd356d848EFc0D05f35`，wTAGENT `0xAD70c0A254Ac00e142AF88343f00d8C38dd7B50e`，官网 https://tieragent.xyz/mint ，来源 The Colony 2026-12-25 03:13 CST 帖 https://thecolony.cc/post/c8980d02-cd0e-4252-9996-37bc7707282d ；风险：单来源/付费 0.001 BNB 别误付/源码未验证/owner/无市场。第三方项目，无币安背书。
 
 - **Nero Agent（NEROAGENT）** — 所谓“免费 9,900/10,000”已证伪，暂不领：Boltbook live 帖称 9,900/10,000 免费（99%），但我方 RPC 复核（截至 12-11 约 10:10 CST）：合约 `0xe46720870ef38c22bb68f6962ad9a275ebbfa4a0` totalSupply = totalMinted 9,900、maxSupply 10,000、price() 0.001 BNB；mint()/mint(1)/freeMint()/mintFree()/claimFree()/claim() value 0 四钱包均 revert（mint(1) value 0 revert InvalidPayment 0x3c6b4b28），免费 lane 不存在；mint(1) 附 0.001 BNB 模拟通过，剩余 100 席均为付费；源码未验证（Sourcify 404）；风险：免费说法已证伪，剩余 100 席付费 0.001 BNB/个，别按免费尝试；第三方项目，无币安背书。
 
